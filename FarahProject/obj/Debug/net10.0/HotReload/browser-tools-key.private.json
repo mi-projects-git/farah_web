@@ -1,0 +1,16 @@
+{
+  "version": 1,
+  "algorithm": "RSA-OAEP-SHA256",
+  "format": "RSAParameters",
+  "publicKey": "MIIBIjANBgkqhkiG9w0BAQEFAAOCAQ8AMIIBCgKCAQEAwxNhMTlsaww1EImBrsMc0AuBJoly\u002B\u002Bqpj3qBIFxgmIA9LJl9YskbOl7rJdv0N3OIezF1nTWv4rkEGq7Q7loMsmg6iJhMh525nCyCvqfv2PBqBGm6lA19OEzoMLoividDzsC0hpx1wo19dGhuC0KoT2AIDyqac8Ng0h/vhRkxtUtjbo0scwtEYsT6l/68iMdAdwii5pHpudy20jFjBrbU89BO6pnc2PvVvO1IyDBsabRqTcbZn\u002BX9vGF\u002BcJDWc4cTNrowKXW7jP01K1pHxneZzs0GVyvKdvSbJKFNO/TROH6iPHruWT7WFLLV1PG7fuXeMyjoEdoTyDjAbZpN6cMclQIDAQAB",
+  "parameters": {
+    "modulus": "wxNhMTlsaww1EImBrsMc0AuBJoly\u002B\u002Bqpj3qBIFxgmIA9LJl9YskbOl7rJdv0N3OIezF1nTWv4rkEGq7Q7loMsmg6iJhMh525nCyCvqfv2PBqBGm6lA19OEzoMLoividDzsC0hpx1wo19dGhuC0KoT2AIDyqac8Ng0h/vhRkxtUtjbo0scwtEYsT6l/68iMdAdwii5pHpudy20jFjBrbU89BO6pnc2PvVvO1IyDBsabRqTcbZn\u002BX9vGF\u002BcJDWc4cTNrowKXW7jP01K1pHxneZzs0GVyvKdvSbJKFNO/TROH6iPHruWT7WFLLV1PG7fuXeMyjoEdoTyDjAbZpN6cMclQ==",
+    "exponent": "AQAB",
+    "d": "X9Y0iJ9igVDU/RPhDz\u002Bx9w\u002B/2nPqdpL5zJBtwb1Ag4t1AmVB8XdFli6trcLavydWZNeOpbaLe4JT3twFryO0Wy3Tm\u002Bnepz24w14muY39yoGKRDLBRB1AaJl39QBtMyhNKtUHm55gSD2E5dysO4H6\u002BEwAiZrvmHHjLjgcTzJqdlsAaQIltsJVEi6PKi4DK7oLnLf4/SuDhvez7qe3d77edciwcI71UTpiNIE/a2K9kT47ftJvh98nKfOq4F0UwgoCVfjyHGEbNLrNYk6oTkxt7/Bj6\u002Bw30jUmprcAz9gQNXBrh13v0u5RUQlkLxY\u002BjU9PeSe3IFsfjfHEjwdSk4gA/Q==",
+    "p": "1acZNSa4Am5Biu5tWOEEPrTAnvci\u002BVbhJMe\u002BmwOVBjB06feygcrXnuleKtzlWkYo8wSu0RPxAqTbmlbEosGIKSUMPM0Pl\u002BCc\u002BmkM6MUw/TY5CO0jbpqbYF5DHwZ71I0qvY\u002BQoENRtnoxqiD8FX6QRYwRuQ\u002B8hdpn0SPzPhjsVZM=",
+    "q": "6b2rNER\u002BOfnkKnlyXpOgwk2utJ1NjhFtS49SOIQUXF27wmEyktimL8JBA6jigceZtVfR3NBAROB2nEdXdKeItgWJN1LtdCGfPZ7ZITvOPSYOdgd2XRkD6npwJ1UaVlZTcsEloFUWmiRvDGtzVWWn3A7ZrAvCEgDbOjI4xqCknjc=",
+    "dp": "gR6\u002Bfj/LHzTxCXy0uu0qepcUfj3Pdi8KXAcXa2mLy7THQ4r957DmBNT2oyLivV7/ancfC55onndxfGIJ7m7V0j/gmHI5hUkqta99LMPXqn/1ki52pmZrlp8BI6PwfHFgLjWwaxqkLIrGrxHGJ1tY558SKuyWu7JV4bA/Vf0L/18=",
+    "dq": "sQlNcOsnx/WzkVAnBec\u002B7aw01OwH38DnTUGiftfbLBJ6scE4suyRAr9YytLRrIZnr2hytZKt\u002Bv0gGUIXxW1XKLaMtXCEFV\u002BZ4uw7fOZ1UO9QKKmCRwU5aBGQfNoCdr4vukz8mLGZyuopifighF/Ygd5lk9/cABLR\u002BQQs6JSn2oU=",
+    "inverseQ": "V91F2lNsamKoDzx4ZMLChQ/x4TyZBVvgEKTxlNTMJWzeM/gT8wjpwAh8Vpx8yEVx5YDR9SCiFfslQwcQXZX0GKjxcolYoiAkPr/Wmci7CGB6srV0WVbzfyo5XMeJ\u002BU94YqOcanizcP1dCXEzkGzyJBNBuibFvukH7Qn/aVOeQCo="
+  }
+}

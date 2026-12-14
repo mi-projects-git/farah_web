@@ -1,0 +1,92 @@
+﻿using AcadmyCourses.IDentity.Inftustucture.JWT;
+using FarahProject.Application.contracts;
+using FarahProject.Application.contracts.Repository;
+using FarahProject.infrastructure.Data.DBContext;
+using FarahProject.infrastructure.Data.Entities;
+using FarahProject.infrastructure.Repository;
+using Microsoft.AspNetCore.Authentication.JwtBearer;
+using Microsoft.AspNetCore.Identity;
+using Microsoft.EntityFrameworkCore;
+using Microsoft.Extensions.Configuration;
+using Microsoft.Extensions.DependencyInjection;
+using Microsoft.IdentityModel.Tokens;
+using System.Text;
+
+namespace FarahProject.infrastructure
+{
+    public static class AddInfrastructureService
+    {
+        public static IServiceCollection AddInfrastructureServices(
+            this IServiceCollection services,
+            IConfiguration configuration)
+        {
+            // Database Configuration
+            services.AddDbContext<ApplicationDBContext>(options =>
+                options.UseSqlServer(
+                    configuration.GetConnectionString("DefaultConnection")));
+            services.AddScoped<IJwtCreator, JwtCreator>();
+            services.AddScoped<IUserRepo, UserRepositoryImplemntation>();
+
+            // Data Protection Configuration
+            services.AddDataProtection();
+
+            // Identity Configuration
+            services.AddIdentityCore<ApplicationUser>(options =>
+            {
+                // Password Settings
+                options.Password.RequireDigit = true;
+                options.Password.RequireLowercase = true;
+                options.Password.RequireUppercase = true;
+                options.Password.RequireNonAlphanumeric = false;
+                options.Password.RequiredLength = 6;
+
+                // User Settings
+                options.User.RequireUniqueEmail = true;
+
+                // Lockout Settings
+                options.Lockout.AllowedForNewUsers = true;
+                options.Lockout.MaxFailedAccessAttempts = 5;
+                options.Lockout.DefaultLockoutTimeSpan =
+                    TimeSpan.FromMinutes(15);
+
+                // SignIn Settings
+                options.SignIn.RequireConfirmedEmail = false;
+                options.SignIn.RequireConfirmedPhoneNumber = false;
+            })
+            .AddRoles<IdentityRole>()
+            .AddEntityFrameworkStores<ApplicationDBContext>()
+            .AddSignInManager()
+            .AddDefaultTokenProviders();
+            var jwtSettings = configuration
+                                           .GetSection("JwtSettings")
+                                           .Get<JwtSettings>()
+                                           ?? throw new InvalidOperationException("JWT Settings are missing.");
+            services
+            .AddAuthentication(options =>
+            {
+                options.DefaultAuthenticateScheme = JwtBearerDefaults.AuthenticationScheme;
+                options.DefaultChallengeScheme = JwtBearerDefaults.AuthenticationScheme;
+                options.DefaultScheme = JwtBearerDefaults.AuthenticationScheme;
+            })
+            .AddJwtBearer(options =>
+            {
+                options.SaveToken = true;
+                options.RequireHttpsMetadata = false;
+
+                options.TokenValidationParameters = new TokenValidationParameters
+                {
+                    ValidateIssuer = true,
+                    ValidIssuer = jwtSettings.Issuer,
+                    ValidateAudience = true,
+                    ValidAudience = jwtSettings.Audience,
+                    ValidateLifetime = true,
+                    ValidateIssuerSigningKey = true,
+                    IssuerSigningKey = new SymmetricSecurityKey(
+                        Encoding.UTF8.GetBytes(jwtSettings.Key)),
+                    ClockSkew = TimeSpan.Zero
+                };
+            });
+            return services;
+        }
+    }
+}

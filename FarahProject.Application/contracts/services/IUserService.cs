@@ -1,0 +1,16 @@
+﻿using FarahProject.Application.Dtos;
+using StockManagment.Application.common;
+using System;
+using System.Collections.Generic;
+using System.Text;
+
+namespace FarahProject.Application.contracts.services
+{
+    public interface IUserService
+    {
+        Task<Result<LoginResponseDtos>> LoginAsync(LoginRequestDtos loginDto ,CancellationToken token);
+        Task<Result<UserResponseDtos>> RegisterAsync(UserRequestDtos registerDto, CancellationToken token);
+        Task<Result<UserResponseDtos>> GoogleLoginAsync(GoogleLoginRequestDtos request, CancellationToken cancellationToken = default);
+        Task<Result<bool>> ChangePasswordAsync(string userId, ChangePasswordRequestDto request, CancellationToken cancellationToken = default);
+    }
+}

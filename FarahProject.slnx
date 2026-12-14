@@ -1,0 +1,6 @@
+<Solution>
+  <Project Path="FarahProject.Application/FarahProject.Application.csproj" />
+  <Project Path="FarahProject.Domain/FarahProject.Domain.csproj" />
+  <Project Path="FarahProject.infrastructure/FarahProject.infrastructure.csproj" />
+  <Project Path="FarahProject/FarahProject.Api.csproj" />
+</Solution>
