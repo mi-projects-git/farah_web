@@ -1,8 +1,8 @@
 {
   "version": 2,
-  "dgSpecHash": "/V3VIlz0NEs=",
+  "dgSpecHash": "iFNVjLt8kVg=",
   "success": true,
-  "projectFilePath": "C:\\Users\\Abdelrahman Shoaib\\source\\repos\\farah_web\\FarahProject\\FarahProject.Application\\FarahProject.Application.csproj",
+  "projectFilePath": "C:\\Users\\Abdelrahman Shoaib\\source\\repos\\FarahProject\\FarahProject.Application\\FarahProject.Application.csproj",
   "expectedPackageFiles": [
     "C:\\Users\\Abdelrahman Shoaib\\.nuget\\packages\\microsoft.extensions.dependencyinjection.abstractions\\10.0.16\\microsoft.extensions.dependencyinjection.abstractions.10.0.16.nupkg.sha512"
   ],

@@ -4482,11 +4482,11 @@
   "project": {
     "version": "1.0.0",
     "restore": {
-      "projectUniqueName": "C:\\Users\\Abdelrahman Shoaib\\source\\repos\\farah_web\\FarahProject\\FarahProject.infrastructure\\FarahProject.infrastructure.csproj",
+      "projectUniqueName": "C:\\Users\\Abdelrahman Shoaib\\source\\repos\\FarahProject\\FarahProject.infrastructure\\FarahProject.infrastructure.csproj",
       "projectName": "FarahProject.infrastructure",
-      "projectPath": "C:\\Users\\Abdelrahman Shoaib\\source\\repos\\farah_web\\FarahProject\\FarahProject.infrastructure\\FarahProject.infrastructure.csproj",
+      "projectPath": "C:\\Users\\Abdelrahman Shoaib\\source\\repos\\FarahProject\\FarahProject.infrastructure\\FarahProject.infrastructure.csproj",
       "packagesPath": "C:\\Users\\Abdelrahman Shoaib\\.nuget\\packages\\",
-      "outputPath": "C:\\Users\\Abdelrahman Shoaib\\source\\repos\\farah_web\\FarahProject\\FarahProject.infrastructure\\obj\\",
+      "outputPath": "C:\\Users\\Abdelrahman Shoaib\\source\\repos\\FarahProject\\FarahProject.infrastructure\\obj\\",
       "projectStyle": "PackageReference",
       "fallbackFolders": [
         "C:\\Program Files (x86)\\Microsoft Visual Studio\\Shared\\NuGetPackages"
@@ -4508,8 +4508,8 @@
           "framework": "net10.0",
           "targetAlias": "net10.0",
           "projectReferences": {
-            "C:\\Users\\Abdelrahman Shoaib\\source\\repos\\farah_web\\FarahProject\\FarahProject.Application\\FarahProject.Application.csproj": {
-              "projectPath": "C:\\Users\\Abdelrahman Shoaib\\source\\repos\\farah_web\\FarahProject\\FarahProject.Application\\FarahProject.Application.csproj"
+            "C:\\Users\\Abdelrahman Shoaib\\source\\repos\\FarahProject\\FarahProject.Application\\FarahProject.Application.csproj": {
+              "projectPath": "C:\\Users\\Abdelrahman Shoaib\\source\\repos\\FarahProject\\FarahProject.Application\\FarahProject.Application.csproj"
             }
           }
         }

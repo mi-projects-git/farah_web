@@ -14,11 +14,11 @@
   "project": {
     "version": "1.0.0",
     "restore": {
-      "projectUniqueName": "C:\\Users\\Abdelrahman Shoaib\\source\\repos\\farah_web\\FarahProject\\FarahProject.Domain\\FarahProject.Domain.csproj",
+      "projectUniqueName": "C:\\Users\\Abdelrahman Shoaib\\source\\repos\\FarahProject\\FarahProject.Domain\\FarahProject.Domain.csproj",
       "projectName": "FarahProject.Domain",
-      "projectPath": "C:\\Users\\Abdelrahman Shoaib\\source\\repos\\farah_web\\FarahProject\\FarahProject.Domain\\FarahProject.Domain.csproj",
+      "projectPath": "C:\\Users\\Abdelrahman Shoaib\\source\\repos\\FarahProject\\FarahProject.Domain\\FarahProject.Domain.csproj",
       "packagesPath": "C:\\Users\\Abdelrahman Shoaib\\.nuget\\packages\\",
-      "outputPath": "C:\\Users\\Abdelrahman Shoaib\\source\\repos\\farah_web\\FarahProject\\FarahProject.Domain\\obj\\",
+      "outputPath": "C:\\Users\\Abdelrahman Shoaib\\source\\repos\\FarahProject\\FarahProject.Domain\\obj\\",
       "projectStyle": "PackageReference",
       "fallbackFolders": [
         "C:\\Program Files (x86)\\Microsoft Visual Studio\\Shared\\NuGetPackages"
