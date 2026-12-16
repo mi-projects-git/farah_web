@@ -49,6 +49,7 @@ namespace AcadmyCourses.IDentity.Inftustucture.JWT
 
             return new JwtSecurityTokenHandler().WriteToken(token);
         }
+    
     }
 
 

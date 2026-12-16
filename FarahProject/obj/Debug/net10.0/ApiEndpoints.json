@@ -17,6 +17,22 @@
   },
   {
     "ContainingType": "FarahProject.Api.Controllers.AuthenticationController",
+    "Method": "ForgotPasswordAsync",
+    "RelativePath": "api/Authentication/forgot-password",
+    "HttpMethod": "POST",
+    "IsController": true,
+    "Order": 0,
+    "Parameters": [
+      {
+        "Name": "request",
+        "Type": "FarahProject.Application.Dtos.ForgotPasswordRequestDto",
+        "IsRequired": true
+      }
+    ],
+    "ReturnTypes": []
+  },
+  {
+    "ContainingType": "FarahProject.Api.Controllers.AuthenticationController",
     "Method": "LoginUsingGoogle",
     "RelativePath": "api/Authentication/google-login",
     "HttpMethod": "POST",
@@ -49,6 +65,22 @@
   },
   {
     "ContainingType": "FarahProject.Api.Controllers.AuthenticationController",
+    "Method": "Refresh",
+    "RelativePath": "api/Authentication/refresh",
+    "HttpMethod": "POST",
+    "IsController": true,
+    "Order": 0,
+    "Parameters": [
+      {
+        "Name": "request",
+        "Type": "FarahProject.Application.Dtos.RefreshTokenRequestDto",
+        "IsRequired": true
+      }
+    ],
+    "ReturnTypes": []
+  },
+  {
+    "ContainingType": "FarahProject.Api.Controllers.AuthenticationController",
     "Method": "RegisterAsync",
     "RelativePath": "api/Authentication/register",
     "HttpMethod": "POST",
@@ -58,6 +90,22 @@
       {
         "Name": "request",
         "Type": "FarahProject.Application.Dtos.UserRequestDtos",
+        "IsRequired": true
+      }
+    ],
+    "ReturnTypes": []
+  },
+  {
+    "ContainingType": "FarahProject.Api.Controllers.AuthenticationController",
+    "Method": "ResetPasswordAsync",
+    "RelativePath": "api/Authentication/reset-password",
+    "HttpMethod": "POST",
+    "IsController": true,
+    "Order": 0,
+    "Parameters": [
+      {
+        "Name": "request",
+        "Type": "FarahProject.Application.Dtos.ResetPasswordRequestDto",
         "IsRequired": true
       }
     ],

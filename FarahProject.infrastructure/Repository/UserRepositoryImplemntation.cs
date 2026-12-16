@@ -5,9 +5,14 @@ using FarahProject.infrastructure.Data.DBContext;
 using FarahProject.infrastructure.Data.Entities;
 using Google.Apis.Auth;
 using Microsoft.AspNetCore.Identity;
+using Microsoft.AspNetCore.WebUtilities;
 using Microsoft.EntityFrameworkCore;
+using Microsoft.Extensions.Configuration;
+using Microsoft.Extensions.Logging;
 using Microsoft.Extensions.Options;
 using StockManagment.Application.common;
+using System.Security.Cryptography;
+using System.Text;
 
 namespace FarahProject.infrastructure.Repository
 {
@@ -17,12 +22,26 @@ namespace FarahProject.infrastructure.Repository
         private readonly ApplicationDBContext _context;
         private readonly IJwtCreator _jwtCreator;
         private readonly GoogleSettings _googleSettings;
-        public UserRepositoryImplemntation(ApplicationDBContext context,UserManager<ApplicationUser> userManager, IJwtCreator jwtCreator, IOptions<GoogleSettings> googleSettings)
+        private readonly IEmailSender<ApplicationUser> _emailSender;
+        private readonly IConfiguration _configuration;
+        private readonly ILogger<UserRepositoryImplemntation> _logger;
+
+        public UserRepositoryImplemntation(
+              ApplicationDBContext context,
+              UserManager<ApplicationUser> userManager,
+              IJwtCreator jwtCreator,
+              IOptions<GoogleSettings> googleSettings,
+              IEmailSender<ApplicationUser> emailSender,
+              IConfiguration configuration,
+              ILogger<UserRepositoryImplemntation> logger)
         {
+            _context = context;
             _userManager = userManager;
             _jwtCreator = jwtCreator;
-            _googleSettings = googleSettings.Value ;
-            _context= context;
+            _googleSettings = googleSettings.Value;
+            _emailSender = emailSender;
+            _configuration = configuration;
+            _logger = logger;
         }
 
         public async Task<Result<bool>> ChangePasswordAsync(string userId, ChangePasswordRequestDto request, CancellationToken cancellationToken = default)
@@ -117,6 +136,40 @@ namespace FarahProject.infrastructure.Repository
             };
 
             return Result<UserResponseDtos>.Success(userResponse);
+        }
+
+        public async Task<Result<bool>> ForgotPasswordAsync(
+            ForgotPasswordRequestDto request,
+            CancellationToken cancellationToken = default)
+        {
+            cancellationToken.ThrowIfCancellationRequested();
+
+            var user = await _userManager.FindByEmailAsync(request.Email.Trim());
+
+            if (user is null)
+            {
+                _logger.LogInformation("Password reset email skipped: user was not found.");
+                return Result<bool>.Success(true);
+            }
+
+            if (!user.isActive)
+            {
+                _logger.LogInformation("Password reset email skipped: user is inactive.");
+                return Result<bool>.Success(true);
+            }
+
+            if (user.Email is null || !await _userManager.IsEmailConfirmedAsync(user))
+            {
+                _logger.LogInformation("Password reset email skipped: email is missing or unconfirmed.");
+                return Result<bool>.Success(true);
+            }
+
+            var code = await _userManager.GeneratePasswordResetTokenAsync(user);
+
+            await _emailSender.SendPasswordResetCodeAsync(user, user.Email, code);
+
+            _logger.LogInformation("Password reset email was accepted by the SMTP server.");
+            return Result<bool>.Success(true);
         }
 
         public async Task<Result<UserResponseDtos>> GoogleLoginAsync(
@@ -296,10 +349,176 @@ namespace FarahProject.infrastructure.Repository
                 return Result<LoginResponseDtos>.Failure(Error.Unauthorized("ErrorType.unauthorized", "Invalid credentials."));
             }
 
-            var token = _jwtCreator.CreateToken(userExisting.Email, userExisting.UserName, userExisting.Id, [], cancellationToken);
-            LoginResponseDtos loginResponse = new LoginResponseDtos { DisplayName = userExisting.DisplayName, Email = userExisting.Email, Token = token };
+            var tokens = await IssueTokenPairAsync(userExisting, Guid.NewGuid(), DateTimeOffset.UtcNow.AddDays(7),cancellationToken);
+            LoginResponseDtos loginResponse = new LoginResponseDtos { DisplayName = userExisting.DisplayName, Email = userExisting.Email, Token = tokens };
 
             return Result<LoginResponseDtos>.Success(loginResponse);
+        }
+        public async Task<Result<bool>> ResetPasswordAsync(
+            ResetPasswordRequestDto request,
+            CancellationToken cancellationToken = default)
+        {
+            cancellationToken.ThrowIfCancellationRequested();
+
+            var invalidCode = Error.Failure(
+                "PasswordReset.InvalidCode",
+                "الكود غير صحيح أو انتهت صلاحيته.");
+
+            var user = await _userManager.FindByEmailAsync(request.Email.Trim());
+
+            if (user is null ||
+                !user.isActive ||
+                user.Email is null ||
+                !await _userManager.IsEmailConfirmedAsync(user) ||
+                !await _userManager.HasPasswordAsync(user))
+            {
+                return Result<bool>.Failure(invalidCode);
+            }
+
+            var result = await _userManager.ResetPasswordAsync(
+                user,
+                request.Code,
+                request.NewPassword);
+
+            if (result.Succeeded)
+            {
+                return Result<bool>.Success(true);
+            }
+
+            if (result.Errors.Any(error =>
+                error.Code == nameof(IdentityErrorDescriber.InvalidToken)))
+            {
+                return Result<bool>.Failure(invalidCode);
+            }
+
+            return Result<bool>.Failure(Error.Failure(
+                "PasswordReset.Failed",
+                string.Join(" ", result.Errors.Select(error => error.Description))));
+        }
+        private static string HashRefreshToken(string refreshToken)
+        {
+            var bytes = Encoding.UTF8.GetBytes(refreshToken);
+            return Convert.ToHexString(SHA256.HashData(bytes));
+        }
+
+        private async Task<TokenResponseDto> IssueTokenPairAsync(
+            ApplicationUser user,
+            Guid sessionId,
+            DateTimeOffset expiresAtUtc,
+            CancellationToken cancellationToken)
+        {
+            cancellationToken.ThrowIfCancellationRequested();
+
+            var userName = await _userManager.GetUserNameAsync(user)
+                ?? throw new InvalidOperationException("The user has no username.");
+
+            var roles = await _userManager.GetRolesAsync(user);
+
+            // استدعاء ميثود CreateToken الموجودة عندك
+            var accessToken = _jwtCreator.CreateToken(
+                user.Email,
+                userName,
+                user.Id,
+                roles,
+                cancellationToken);
+
+            var refreshToken = WebEncoders.Base64UrlEncode(
+                RandomNumberGenerator.GetBytes(32));
+
+            var entity = new RefreshToken
+            {
+                Id = Guid.NewGuid(),
+                SessionId = sessionId,
+                UserId = user.Id,
+                TokenHash = HashRefreshToken(refreshToken),
+                ExpiresAtUtc = expiresAtUtc
+            };
+
+            _context.RefreshTokens.Add(entity);
+            await _context.SaveChangesAsync(cancellationToken);
+
+            return new TokenResponseDto(accessToken, refreshToken, expiresAtUtc);
+        }
+        public async Task<Result<TokenResponseDto>> RefreshAsync(
+    RefreshTokenRequestDto request,
+    CancellationToken cancellationToken = default)
+        {
+            var invalidToken = Error.Failure(
+                "Auth.InvalidRefreshToken",
+                "الجلسة غير صالحة. سجّل الدخول مرة تانية.");
+
+            if (string.IsNullOrWhiteSpace(request.RefreshToken))
+            {
+                return Result<TokenResponseDto>.Failure(invalidToken);
+            }
+
+            var tokenHash = HashRefreshToken(request.RefreshToken);
+
+            await using var transaction =
+                await _context.Database.BeginTransactionAsync(cancellationToken);
+
+            var currentToken = await _context.RefreshTokens
+                .AsNoTracking()
+                .SingleOrDefaultAsync(
+                    token => token.TokenHash == tokenHash,
+                    cancellationToken);
+
+            var now = DateTimeOffset.UtcNow;
+
+            if (currentToken is null ||
+                currentToken.RevokedAtUtc.HasValue ||
+                currentToken.ExpiresAtUtc <= now)
+            {
+                return Result<TokenResponseDto>.Failure(invalidToken);
+            }
+
+            // ينجح التحديث لطلب واحد فقط، حتى لو وصل طلبان بنفس الرمز.
+            var updatedRows = await _context.RefreshTokens
+                .Where(token =>
+                    token.Id == currentToken.Id &&
+                    token.UsedAtUtc == null &&
+                    token.RevokedAtUtc == null &&
+                    token.ExpiresAtUtc > now)
+                .ExecuteUpdateAsync(
+                    update => update.SetProperty(
+                        token => token.UsedAtUtc,
+                        (DateTimeOffset?)now),
+                    cancellationToken);
+
+            if (updatedRows == 0)
+            {
+                // الرمز لم يعد متاحًا للاستهلاك. ألغِ الجلسة المرتبطة به.
+                await _context.RefreshTokens
+                    .Where(token =>
+                        token.SessionId == currentToken.SessionId &&
+                        token.RevokedAtUtc == null)
+                    .ExecuteUpdateAsync(
+                        update => update.SetProperty(
+                            token => token.RevokedAtUtc,
+                            (DateTimeOffset?)now),
+                        cancellationToken);
+
+                await transaction.CommitAsync(cancellationToken);
+
+                return Result<TokenResponseDto>.Failure(invalidToken);
+            }
+
+            var user = await _userManager.FindByIdAsync(currentToken.UserId);
+
+            if (user is null || !user.isActive)
+            {
+                return Result<TokenResponseDto>.Failure(invalidToken);
+            }
+
+            var tokens = await IssueTokenPairAsync(
+                user,
+                currentToken.SessionId,
+                currentToken.ExpiresAtUtc,
+                cancellationToken);
+
+            await transaction.CommitAsync(cancellationToken);
+
+            return Result<TokenResponseDto>.Success(tokens);
         }
     }
 }

@@ -1,6 +1,9 @@
 using AcadmyCourses.IDentity.Inftustucture.JWT;
-using FarahProject.Application.services;
+using FarahProject.Application;
 using FarahProject.infrastructure;
+using FarahProject.infrastructure.Data.Entities;
+using FarahProject.infrastructure.Services;
+using Microsoft.AspNetCore.Identity;
 using Microsoft.OpenApi;
 
 namespace FarahProject.Api
@@ -11,15 +14,15 @@ namespace FarahProject.Api
         {
             var builder = WebApplication.CreateBuilder(args);
 
+            builder.Services.AddInfrastructureServices(
+              builder.Configuration);
             // Controllers
             builder.Services.AddControllers();
 
             // OpenAPI
             builder.Services.AddOpenApi();
 
-            // Infrastructure Services
-            builder.Services.AddInfrastructureServices(
-                builder.Configuration);
+          
 
             // Application Services
             builder.Services.AddApplicationServicesMethod();
@@ -29,6 +32,11 @@ namespace FarahProject.Api
                 builder.Configuration.GetSection("JwtSettings"));
             builder.Services.Configure<GoogleSettings>(
                 builder.Configuration.GetSection("GoogleSettings"));
+            builder.Services.Configure<IdentityOptions>(options =>
+            {
+                options.Tokens.PasswordResetTokenProvider =
+                    TokenOptions.DefaultEmailProvider;
+            });
 
             // Swagger Configuration
             builder.Services.AddEndpointsApiExplorer();
@@ -60,7 +68,22 @@ namespace FarahProject.Api
                             new List<string>()
                     });
             });
+            builder.Services.AddOptions<SmtpOptions>()
+     .BindConfiguration(SmtpOptions.SectionName)
+     .Validate(o => !string.IsNullOrWhiteSpace(o.Host),
+         "Smtp:Host is missing.")
+     .Validate(o => o.Port is > 0 and <= 65535,
+         "Smtp:Port must be between 1 and 65535.")
+     .Validate(o => !string.IsNullOrWhiteSpace(o.Username),
+         "Smtp:Username is missing.")
+     .Validate(o => !string.IsNullOrWhiteSpace(o.FromEmail),
+         "Smtp:FromEmail is missing.")
+     .Validate(o => !string.IsNullOrWhiteSpace(o.Password),
+         "Smtp:Password is missing.")
+     .ValidateOnStart();
 
+
+            builder.Services.AddScoped<IEmailSender<ApplicationUser>, IdentityEmailSender>();
             var app = builder.Build();
 
             // Swagger Middleware

@@ -4,6 +4,7 @@ using FarahProject.Application.contracts.Repository;
 using FarahProject.infrastructure.Data.DBContext;
 using FarahProject.infrastructure.Data.Entities;
 using FarahProject.infrastructure.Repository;
+using FarahProject.infrastructure.Services;
 using Microsoft.AspNetCore.Authentication.JwtBearer;
 using Microsoft.AspNetCore.Identity;
 using Microsoft.EntityFrameworkCore;
@@ -57,6 +58,9 @@ namespace FarahProject.infrastructure
             .AddEntityFrameworkStores<ApplicationDBContext>()
             .AddSignInManager()
             .AddDefaultTokenProviders();
+
+            services.AddTransient<IEmailSender<ApplicationUser>, SmtpIdentityEmailSender>();
+
             var jwtSettings = configuration
                                            .GetSection("JwtSettings")
                                            .Get<JwtSettings>()

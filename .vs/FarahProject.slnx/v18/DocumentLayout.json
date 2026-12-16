@@ -1,42 +1,117 @@
 {
   "Version": 1,
-  "WorkspaceRootPath": "C:\\Users\\Abdelrahman Shoaib\\source\\repos\\farah_web\\FarahProject\\",
+  "WorkspaceRootPath": "C:\\Users\\Abdelrahman Shoaib\\source\\repos\\FarahProject\\",
   "Documents": [
     {
-      "AbsoluteMoniker": "D:0:0:{4BD19047-1AA1-B233-604A-FA3E40590CE5}|FarahProject.infrastructure\\FarahProject.infrastructure.csproj|c:\\users\\abdelrahman shoaib\\source\\repos\\farah_web\\farahproject\\farahproject.infrastructure\\addinfrastructureservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
-      "RelativeMoniker": "D:0:0:{4BD19047-1AA1-B233-604A-FA3E40590CE5}|FarahProject.infrastructure\\FarahProject.infrastructure.csproj|solutionrelative:farahproject.infrastructure\\addinfrastructureservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
-    },
-    {
-      "AbsoluteMoniker": "D:0:0:{9C89D21C-EAEF-F69C-3E24-9A655F953428}|FarahProject\\FarahProject.Api.csproj|c:\\users\\abdelrahman shoaib\\source\\repos\\farah_web\\farahproject\\farahproject\\controllers\\authenticationcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "AbsoluteMoniker": "D:0:0:{9C89D21C-EAEF-F69C-3E24-9A655F953428}|FarahProject\\FarahProject.Api.csproj|c:\\users\\abdelrahman shoaib\\source\\repos\\farahproject\\farahproject\\controllers\\authenticationcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
       "RelativeMoniker": "D:0:0:{9C89D21C-EAEF-F69C-3E24-9A655F953428}|FarahProject\\FarahProject.Api.csproj|solutionrelative:farahproject\\controllers\\authenticationcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
     },
     {
-      "AbsoluteMoniker": "D:0:0:{71F7FC80-5160-BDBC-CFE8-CB0D6E90A359}|FarahProject.Application\\FarahProject.Application.csproj|c:\\users\\abdelrahman shoaib\\source\\repos\\farah_web\\farahproject\\farahproject.application\\userservices.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
-      "RelativeMoniker": "D:0:0:{71F7FC80-5160-BDBC-CFE8-CB0D6E90A359}|FarahProject.Application\\FarahProject.Application.csproj|solutionrelative:farahproject.application\\userservices.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+      "AbsoluteMoniker": "D:0:0:{71F7FC80-5160-BDBC-CFE8-CB0D6E90A359}|FarahProject.Application\\FarahProject.Application.csproj|c:\\users\\abdelrahman shoaib\\source\\repos\\farahproject\\farahproject.application\\services\\userservices.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{71F7FC80-5160-BDBC-CFE8-CB0D6E90A359}|FarahProject.Application\\FarahProject.Application.csproj|solutionrelative:farahproject.application\\services\\userservices.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
     },
     {
-      "AbsoluteMoniker": "D:0:0:{71F7FC80-5160-BDBC-CFE8-CB0D6E90A359}|FarahProject.Application\\FarahProject.Application.csproj|c:\\users\\abdelrahman shoaib\\source\\repos\\farah_web\\farahproject\\farahproject.application\\services\\addapplicationservices.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
-      "RelativeMoniker": "D:0:0:{71F7FC80-5160-BDBC-CFE8-CB0D6E90A359}|FarahProject.Application\\FarahProject.Application.csproj|solutionrelative:farahproject.application\\services\\addapplicationservices.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
-    },
-    {
-      "AbsoluteMoniker": "D:0:0:{71F7FC80-5160-BDBC-CFE8-CB0D6E90A359}|FarahProject.Application\\FarahProject.Application.csproj|c:\\users\\abdelrahman shoaib\\source\\repos\\farah_web\\farahproject\\farahproject.application\\contracts\\services\\iuserservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "AbsoluteMoniker": "D:0:0:{71F7FC80-5160-BDBC-CFE8-CB0D6E90A359}|FarahProject.Application\\FarahProject.Application.csproj|c:\\users\\abdelrahman shoaib\\source\\repos\\farahproject\\farahproject.application\\contracts\\services\\iuserservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
       "RelativeMoniker": "D:0:0:{71F7FC80-5160-BDBC-CFE8-CB0D6E90A359}|FarahProject.Application\\FarahProject.Application.csproj|solutionrelative:farahproject.application\\contracts\\services\\iuserservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
     },
     {
-      "AbsoluteMoniker": "D:0:0:{71F7FC80-5160-BDBC-CFE8-CB0D6E90A359}|FarahProject.Application\\FarahProject.Application.csproj|c:\\users\\abdelrahman shoaib\\source\\repos\\farah_web\\farahproject\\farahproject.application\\dtos\\loginrequestdtos.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
-      "RelativeMoniker": "D:0:0:{71F7FC80-5160-BDBC-CFE8-CB0D6E90A359}|FarahProject.Application\\FarahProject.Application.csproj|solutionrelative:farahproject.application\\dtos\\loginrequestdtos.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+      "AbsoluteMoniker": "D:0:0:{71F7FC80-5160-BDBC-CFE8-CB0D6E90A359}|FarahProject.Application\\FarahProject.Application.csproj|c:\\users\\abdelrahman shoaib\\source\\repos\\farahproject\\farahproject.application\\dtos\\tokenresponsedto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{71F7FC80-5160-BDBC-CFE8-CB0D6E90A359}|FarahProject.Application\\FarahProject.Application.csproj|solutionrelative:farahproject.application\\dtos\\tokenresponsedto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
     },
     {
-      "AbsoluteMoniker": "D:0:0:{4BD19047-1AA1-B233-604A-FA3E40590CE5}|FarahProject.infrastructure\\FarahProject.infrastructure.csproj|c:\\users\\abdelrahman shoaib\\source\\repos\\farah_web\\farahproject\\farahproject.infrastructure\\migrations\\20261210151240_create display name prop in applicationuser.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
-      "RelativeMoniker": "D:0:0:{4BD19047-1AA1-B233-604A-FA3E40590CE5}|FarahProject.infrastructure\\FarahProject.infrastructure.csproj|solutionrelative:farahproject.infrastructure\\migrations\\20261210151240_create display name prop in applicationuser.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
-    },
-    {
-      "AbsoluteMoniker": "D:0:0:{4BD19047-1AA1-B233-604A-FA3E40590CE5}|FarahProject.infrastructure\\FarahProject.infrastructure.csproj|c:\\users\\abdelrahman shoaib\\source\\repos\\farah_web\\farahproject\\farahproject.infrastructure\\repository\\userrepositoryimplemntation.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "AbsoluteMoniker": "D:0:0:{4BD19047-1AA1-B233-604A-FA3E40590CE5}|FarahProject.infrastructure\\FarahProject.infrastructure.csproj|c:\\users\\abdelrahman shoaib\\source\\repos\\farahproject\\farahproject.infrastructure\\repository\\userrepositoryimplemntation.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
       "RelativeMoniker": "D:0:0:{4BD19047-1AA1-B233-604A-FA3E40590CE5}|FarahProject.infrastructure\\FarahProject.infrastructure.csproj|solutionrelative:farahproject.infrastructure\\repository\\userrepositoryimplemntation.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
     },
     {
-      "AbsoluteMoniker": "D:0:0:{9C89D21C-EAEF-F69C-3E24-9A655F953428}|FarahProject\\FarahProject.Api.csproj|c:\\users\\abdelrahman shoaib\\source\\repos\\farah_web\\farahproject\\farahproject\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "AbsoluteMoniker": "D:0:0:{71F7FC80-5160-BDBC-CFE8-CB0D6E90A359}|FarahProject.Application\\FarahProject.Application.csproj|c:\\users\\abdelrahman shoaib\\source\\repos\\farahproject\\farahproject.application\\contracts\\repository\\iuserrepo.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{71F7FC80-5160-BDBC-CFE8-CB0D6E90A359}|FarahProject.Application\\FarahProject.Application.csproj|solutionrelative:farahproject.application\\contracts\\repository\\iuserrepo.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{71F7FC80-5160-BDBC-CFE8-CB0D6E90A359}|FarahProject.Application\\FarahProject.Application.csproj|c:\\users\\abdelrahman shoaib\\source\\repos\\farahproject\\farahproject.application\\dtos\\refreshtokenrequestdto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{71F7FC80-5160-BDBC-CFE8-CB0D6E90A359}|FarahProject.Application\\FarahProject.Application.csproj|solutionrelative:farahproject.application\\dtos\\refreshtokenrequestdto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{71F7FC80-5160-BDBC-CFE8-CB0D6E90A359}|FarahProject.Application\\FarahProject.Application.csproj|c:\\users\\abdelrahman shoaib\\source\\repos\\farahproject\\farahproject.application\\dtos\\loginrequestdtos.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{71F7FC80-5160-BDBC-CFE8-CB0D6E90A359}|FarahProject.Application\\FarahProject.Application.csproj|solutionrelative:farahproject.application\\dtos\\loginrequestdtos.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{4BD19047-1AA1-B233-604A-FA3E40590CE5}|FarahProject.infrastructure\\FarahProject.infrastructure.csproj|c:\\users\\abdelrahman shoaib\\source\\repos\\farahproject\\farahproject.infrastructure\\data\\entities\\refreshtoken.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{4BD19047-1AA1-B233-604A-FA3E40590CE5}|FarahProject.infrastructure\\FarahProject.infrastructure.csproj|solutionrelative:farahproject.infrastructure\\data\\entities\\refreshtoken.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{4BD19047-1AA1-B233-604A-FA3E40590CE5}|FarahProject.infrastructure\\FarahProject.infrastructure.csproj|c:\\users\\abdelrahman shoaib\\source\\repos\\farahproject\\farahproject.infrastructure\\data\\dbcontext\\applicationdbcontext.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{4BD19047-1AA1-B233-604A-FA3E40590CE5}|FarahProject.infrastructure\\FarahProject.infrastructure.csproj|solutionrelative:farahproject.infrastructure\\data\\dbcontext\\applicationdbcontext.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{4BD19047-1AA1-B233-604A-FA3E40590CE5}|FarahProject.infrastructure\\FarahProject.infrastructure.csproj|c:\\users\\abdelrahman shoaib\\source\\repos\\farahproject\\farahproject.infrastructure\\data\\entities\\applicationuser.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{4BD19047-1AA1-B233-604A-FA3E40590CE5}|FarahProject.infrastructure\\FarahProject.infrastructure.csproj|solutionrelative:farahproject.infrastructure\\data\\entities\\applicationuser.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{4BD19047-1AA1-B233-604A-FA3E40590CE5}|FarahProject.infrastructure\\FarahProject.infrastructure.csproj|c:\\users\\abdelrahman shoaib\\source\\repos\\farahproject\\farahproject.infrastructure\\addinfrastructureservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{4BD19047-1AA1-B233-604A-FA3E40590CE5}|FarahProject.infrastructure\\FarahProject.infrastructure.csproj|solutionrelative:farahproject.infrastructure\\addinfrastructureservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{4BD19047-1AA1-B233-604A-FA3E40590CE5}|FarahProject.infrastructure\\FarahProject.infrastructure.csproj|c:\\users\\abdelrahman shoaib\\source\\repos\\farahproject\\farahproject.infrastructure\\configutations\\refreshtokenconfiguration.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{4BD19047-1AA1-B233-604A-FA3E40590CE5}|FarahProject.infrastructure\\FarahProject.infrastructure.csproj|solutionrelative:farahproject.infrastructure\\configutations\\refreshtokenconfiguration.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|C:\\Users\\Abdelrahman Shoaib\\source\\repos\\FarahProject\\FarahProject.infrastructure\\Migrations\\20261216100939_CreateRefreshTokensTable.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|solutionrelative:FarahProject.infrastructure\\Migrations\\20261216100939_CreateRefreshTokensTable.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{9C89D21C-EAEF-F69C-3E24-9A655F953428}|FarahProject\\FarahProject.Api.csproj|c:\\users\\abdelrahman shoaib\\source\\repos\\farahproject\\farahproject\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
       "RelativeMoniker": "D:0:0:{9C89D21C-EAEF-F69C-3E24-9A655F953428}|FarahProject\\FarahProject.Api.csproj|solutionrelative:farahproject\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{9C89D21C-EAEF-F69C-3E24-9A655F953428}|FarahProject\\FarahProject.Api.csproj|c:\\users\\abdelrahman shoaib\\source\\repos\\farahproject\\farahproject\\appsettings.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}",
+      "RelativeMoniker": "D:0:0:{9C89D21C-EAEF-F69C-3E24-9A655F953428}|FarahProject\\FarahProject.Api.csproj|solutionrelative:farahproject\\appsettings.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{4BD19047-1AA1-B233-604A-FA3E40590CE5}|FarahProject.infrastructure\\FarahProject.infrastructure.csproj|c:\\users\\abdelrahman shoaib\\source\\repos\\farahproject\\farahproject.infrastructure\\farahproject.infrastructure.csproj||{FA3CD31E-987B-443A-9B81-186104E8DAC1}|",
+      "RelativeMoniker": "D:0:0:{4BD19047-1AA1-B233-604A-FA3E40590CE5}|FarahProject.infrastructure\\FarahProject.infrastructure.csproj|solutionrelative:farahproject.infrastructure\\farahproject.infrastructure.csproj||{FA3CD31E-987B-443A-9B81-186104E8DAC1}|"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{4BD19047-1AA1-B233-604A-FA3E40590CE5}|FarahProject.infrastructure\\FarahProject.infrastructure.csproj|c:\\users\\abdelrahman shoaib\\source\\repos\\farahproject\\farahproject.infrastructure\\jwt\\jwtcreator.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{4BD19047-1AA1-B233-604A-FA3E40590CE5}|FarahProject.infrastructure\\FarahProject.infrastructure.csproj|solutionrelative:farahproject.infrastructure\\jwt\\jwtcreator.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{71F7FC80-5160-BDBC-CFE8-CB0D6E90A359}|FarahProject.Application\\FarahProject.Application.csproj|c:\\users\\abdelrahman shoaib\\source\\repos\\farahproject\\farahproject.application\\dtos\\forgotpasswordrequestdto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{71F7FC80-5160-BDBC-CFE8-CB0D6E90A359}|FarahProject.Application\\FarahProject.Application.csproj|solutionrelative:farahproject.application\\dtos\\forgotpasswordrequestdto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{4BD19047-1AA1-B233-604A-FA3E40590CE5}|FarahProject.infrastructure\\FarahProject.infrastructure.csproj|c:\\users\\abdelrahman shoaib\\source\\repos\\farahproject\\farahproject.infrastructure\\services\\identityemailsender.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{4BD19047-1AA1-B233-604A-FA3E40590CE5}|FarahProject.infrastructure\\FarahProject.infrastructure.csproj|solutionrelative:farahproject.infrastructure\\services\\identityemailsender.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{4BD19047-1AA1-B233-604A-FA3E40590CE5}|FarahProject.infrastructure\\FarahProject.infrastructure.csproj|c:\\users\\abdelrahman shoaib\\source\\repos\\farahproject\\farahproject.infrastructure\\services\\smtpoptions.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{4BD19047-1AA1-B233-604A-FA3E40590CE5}|FarahProject.infrastructure\\FarahProject.infrastructure.csproj|solutionrelative:farahproject.infrastructure\\services\\smtpoptions.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|C:\\Users\\Abdelrahman Shoaib\\source\\repos\\FarahProject\\README.md||{EFC0BB08-EA7D-40C6-A696-C870411A895B}",
+      "RelativeMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|solutionrelative:README.md||{EFC0BB08-EA7D-40C6-A696-C870411A895B}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|C:\\Users\\Abdelrahman Shoaib\\AppData\\Roaming\\Microsoft\\UserSecrets\\234bd656-efd3-418a-a9b1-fd2865228379\\secrets.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{9C89D21C-EAEF-F69C-3E24-9A655F953428}|FarahProject\\FarahProject.Api.csproj|c:\\users\\abdelrahman shoaib\\source\\repos\\farahproject\\farahproject\\farahproject.api.csproj||{FA3CD31E-987B-443A-9B81-186104E8DAC1}|",
+      "RelativeMoniker": "D:0:0:{9C89D21C-EAEF-F69C-3E24-9A655F953428}|FarahProject\\FarahProject.Api.csproj|solutionrelative:farahproject\\farahproject.api.csproj||{FA3CD31E-987B-443A-9B81-186104E8DAC1}|"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{71F7FC80-5160-BDBC-CFE8-CB0D6E90A359}|FarahProject.Application\\FarahProject.Application.csproj|c:\\users\\abdelrahman shoaib\\source\\repos\\farahproject\\farahproject.application\\dtos\\resetpasswordrequestdto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{71F7FC80-5160-BDBC-CFE8-CB0D6E90A359}|FarahProject.Application\\FarahProject.Application.csproj|solutionrelative:farahproject.application\\dtos\\resetpasswordrequestdto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{4BD19047-1AA1-B233-604A-FA3E40590CE5}|FarahProject.infrastructure\\FarahProject.infrastructure.csproj|c:\\users\\abdelrahman shoaib\\source\\repos\\farahproject\\farahproject.infrastructure\\services\\smtpidentityemailsender.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{4BD19047-1AA1-B233-604A-FA3E40590CE5}|FarahProject.infrastructure\\FarahProject.infrastructure.csproj|solutionrelative:farahproject.infrastructure\\services\\smtpidentityemailsender.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{71F7FC80-5160-BDBC-CFE8-CB0D6E90A359}|FarahProject.Application\\FarahProject.Application.csproj|c:\\users\\abdelrahman shoaib\\source\\repos\\farahproject\\farahproject.application\\addapplicationservices.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{71F7FC80-5160-BDBC-CFE8-CB0D6E90A359}|FarahProject.Application\\FarahProject.Application.csproj|solutionrelative:farahproject.application\\addapplicationservices.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{4BD19047-1AA1-B233-604A-FA3E40590CE5}|FarahProject.infrastructure\\FarahProject.infrastructure.csproj|c:\\users\\abdelrahman shoaib\\source\\repos\\farahproject\\farahproject.infrastructure\\migrations\\20261210151240_create display name prop in applicationuser.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{4BD19047-1AA1-B233-604A-FA3E40590CE5}|FarahProject.infrastructure\\FarahProject.infrastructure.csproj|solutionrelative:farahproject.infrastructure\\migrations\\20261210151240_create display name prop in applicationuser.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
     }
   ],
   "DocumentGroupContainers": [
@@ -46,17 +121,280 @@
       "DocumentGroups": [
         {
           "DockedWidth": 200,
-          "SelectedChildIndex": 0,
+          "SelectedChildIndex": 20,
           "Children": [
             {
               "$type": "Document",
-              "DocumentIndex": 0,
+              "DocumentIndex": 3,
+              "Title": "TokenResponseDto.cs",
+              "DocumentMoniker": "C:\\Users\\Abdelrahman Shoaib\\source\\repos\\FarahProject\\FarahProject.Application\\Dtos\\TokenResponseDto.cs",
+              "RelativeDocumentMoniker": "FarahProject.Application\\Dtos\\TokenResponseDto.cs",
+              "ToolTip": "C:\\Users\\Abdelrahman Shoaib\\source\\repos\\FarahProject\\FarahProject.Application\\Dtos\\TokenResponseDto.cs",
+              "RelativeToolTip": "FarahProject.Application\\Dtos\\TokenResponseDto.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAuwAcAAAAZAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-12-16T10:23:13.398Z",
+              "EditorCaption": "",
+              "OwnerCaption": "%2"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 6,
+              "Title": "RefreshTokenRequestDto.cs",
+              "DocumentMoniker": "C:\\Users\\Abdelrahman Shoaib\\source\\repos\\FarahProject\\FarahProject.Application\\Dtos\\RefreshTokenRequestDto.cs",
+              "RelativeDocumentMoniker": "FarahProject.Application\\Dtos\\RefreshTokenRequestDto.cs",
+              "ToolTip": "C:\\Users\\Abdelrahman Shoaib\\source\\repos\\FarahProject\\FarahProject.Application\\Dtos\\RefreshTokenRequestDto.cs",
+              "RelativeToolTip": "FarahProject.Application\\Dtos\\RefreshTokenRequestDto.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAA0AAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-12-16T10:22:42.502Z",
+              "EditorCaption": "",
+              "OwnerCaption": "%2"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 13,
+              "Title": "20261216100939_CreateRefreshTokensTable.cs",
+              "DocumentMoniker": "C:\\Users\\Abdelrahman Shoaib\\source\\repos\\FarahProject\\FarahProject.infrastructure\\Migrations\\20261216100939_CreateRefreshTokensTable.cs",
+              "RelativeDocumentMoniker": "FarahProject.infrastructure\\Migrations\\20261216100939_CreateRefreshTokensTable.cs",
+              "ToolTip": "C:\\Users\\Abdelrahman Shoaib\\source\\repos\\FarahProject\\FarahProject.infrastructure\\Migrations\\20261216100939_CreateRefreshTokensTable.cs",
+              "RelativeToolTip": "FarahProject.infrastructure\\Migrations\\20261216100939_CreateRefreshTokensTable.cs",
+              "ViewState": "AgIAAAgAAAAAAAAAAAAxwAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-12-16T10:09:39.933Z",
+              "EditorCaption": "",
+              "OwnerCaption": "%3"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 12,
+              "Title": "RefreshTokenConfiguration.cs",
+              "DocumentMoniker": "C:\\Users\\Abdelrahman Shoaib\\source\\repos\\FarahProject\\FarahProject.infrastructure\\Configutations\\RefreshTokenConfiguration.cs",
+              "RelativeDocumentMoniker": "FarahProject.infrastructure\\Configutations\\RefreshTokenConfiguration.cs",
+              "ToolTip": "C:\\Users\\Abdelrahman Shoaib\\source\\repos\\FarahProject\\FarahProject.infrastructure\\Configutations\\RefreshTokenConfiguration.cs",
+              "RelativeToolTip": "FarahProject.infrastructure\\Configutations\\RefreshTokenConfiguration.cs",
+              "ViewState": "AgIAAAoAAAAAAAAAAAAUwA4AAAAWAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-12-16T09:55:17.045Z",
+              "EditorCaption": "",
+              "OwnerCaption": "%2"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 16,
+              "Title": "FarahProject.infrastructure",
+              "DocumentMoniker": "C:\\Users\\Abdelrahman Shoaib\\source\\repos\\FarahProject\\FarahProject.infrastructure\\FarahProject.infrastructure.csproj",
+              "RelativeDocumentMoniker": "FarahProject.infrastructure\\FarahProject.infrastructure.csproj",
+              "ToolTip": "C:\\Users\\Abdelrahman Shoaib\\source\\repos\\FarahProject\\FarahProject.infrastructure\\FarahProject.infrastructure.csproj",
+              "RelativeToolTip": "FarahProject.infrastructure\\FarahProject.infrastructure.csproj",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000758|",
+              "WhenOpened": "2026-12-16T09:54:47.675Z",
+              "EditorCaption": "",
+              "OwnerCaption": "FarahProject.infrastructure"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 8,
+              "Title": "RefreshToken.cs",
+              "DocumentMoniker": "C:\\Users\\Abdelrahman Shoaib\\source\\repos\\FarahProject\\FarahProject.infrastructure\\Data\\Entities\\RefreshToken.cs",
+              "RelativeDocumentMoniker": "FarahProject.infrastructure\\Data\\Entities\\RefreshToken.cs",
+              "ToolTip": "C:\\Users\\Abdelrahman Shoaib\\source\\repos\\FarahProject\\FarahProject.infrastructure\\Data\\Entities\\RefreshToken.cs",
+              "RelativeToolTip": "FarahProject.infrastructure\\Data\\Entities\\RefreshToken.cs",
+              "ViewState": "AgIAAAQAAAAAAAAAAAAmwAoAAAAWAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-12-16T09:53:27.514Z",
+              "EditorCaption": "",
+              "OwnerCaption": "%2"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 17,
+              "Title": "JwtCreator.cs",
+              "DocumentMoniker": "C:\\Users\\Abdelrahman Shoaib\\source\\repos\\FarahProject\\FarahProject.infrastructure\\JWT\\JwtCreator.cs",
+              "RelativeDocumentMoniker": "FarahProject.infrastructure\\JWT\\JwtCreator.cs",
+              "ToolTip": "C:\\Users\\Abdelrahman Shoaib\\source\\repos\\FarahProject\\FarahProject.infrastructure\\JWT\\JwtCreator.cs",
+              "RelativeToolTip": "FarahProject.infrastructure\\JWT\\JwtCreator.cs",
+              "ViewState": "AgIAABIAAAAAAAAAAAAYwBcAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-12-16T09:45:04.208Z",
+              "EditorCaption": "",
+              "OwnerCaption": "%2"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 10,
+              "Title": "ApplicationUser.cs",
+              "DocumentMoniker": "C:\\Users\\Abdelrahman Shoaib\\source\\repos\\FarahProject\\FarahProject.infrastructure\\Data\\Entities\\ApplicationUser.cs",
+              "RelativeDocumentMoniker": "FarahProject.infrastructure\\Data\\Entities\\ApplicationUser.cs",
+              "ToolTip": "C:\\Users\\Abdelrahman Shoaib\\source\\repos\\FarahProject\\FarahProject.infrastructure\\Data\\Entities\\ApplicationUser.cs",
+              "RelativeToolTip": "FarahProject.infrastructure\\Data\\Entities\\ApplicationUser.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABAAAAAiAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-12-16T08:42:57.914Z",
+              "EditorCaption": "",
+              "OwnerCaption": "%2"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 9,
+              "Title": "ApplicationDBContext.cs",
+              "DocumentMoniker": "C:\\Users\\Abdelrahman Shoaib\\source\\repos\\FarahProject\\FarahProject.infrastructure\\Data\\DBContext\\ApplicationDBContext.cs",
+              "RelativeDocumentMoniker": "FarahProject.infrastructure\\Data\\DBContext\\ApplicationDBContext.cs",
+              "ToolTip": "C:\\Users\\Abdelrahman Shoaib\\source\\repos\\FarahProject\\FarahProject.infrastructure\\Data\\DBContext\\ApplicationDBContext.cs",
+              "RelativeToolTip": "FarahProject.infrastructure\\Data\\DBContext\\ApplicationDBContext.cs",
+              "ViewState": "AgIAAA0AAAAAAAAAAAAxwAwAAABIAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-12-16T08:40:14.59Z",
+              "EditorCaption": "",
+              "OwnerCaption": "%2"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 22,
+              "Title": "secrets.json",
+              "DocumentMoniker": "C:\\Users\\Abdelrahman Shoaib\\AppData\\Roaming\\Microsoft\\UserSecrets\\234bd656-efd3-418a-a9b1-fd2865228379\\secrets.json",
+              "RelativeDocumentMoniker": "..\\..\\..\\AppData\\Roaming\\Microsoft\\UserSecrets\\234bd656-efd3-418a-a9b1-fd2865228379\\secrets.json",
+              "ToolTip": "C:\\Users\\Abdelrahman Shoaib\\AppData\\Roaming\\Microsoft\\UserSecrets\\234bd656-efd3-418a-a9b1-fd2865228379\\secrets.json",
+              "RelativeToolTip": "..\\..\\..\\AppData\\Roaming\\Microsoft\\UserSecrets\\234bd656-efd3-418a-a9b1-fd2865228379\\secrets.json",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAcAAAAgAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001642|",
+              "WhenOpened": "2026-12-15T15:32:59.52Z",
+              "OwnerCaption": "%3"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 15,
+              "Title": "appsettings.json",
+              "DocumentMoniker": "C:\\Users\\Abdelrahman Shoaib\\source\\repos\\FarahProject\\FarahProject\\appsettings.json",
+              "RelativeDocumentMoniker": "FarahProject\\appsettings.json",
+              "ToolTip": "C:\\Users\\Abdelrahman Shoaib\\source\\repos\\FarahProject\\FarahProject\\appsettings.json",
+              "RelativeToolTip": "FarahProject\\appsettings.json",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABQAAAAdAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001642|",
+              "WhenOpened": "2026-12-15T15:09:45.735Z",
+              "EditorCaption": "",
+              "OwnerCaption": "%2"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 19,
+              "Title": "IdentityEmailSender.cs",
+              "DocumentMoniker": "C:\\Users\\Abdelrahman Shoaib\\source\\repos\\FarahProject\\FarahProject.infrastructure\\Services\\IdentityEmailSender.cs",
+              "RelativeDocumentMoniker": "FarahProject.infrastructure\\Services\\IdentityEmailSender.cs",
+              "ToolTip": "C:\\Users\\Abdelrahman Shoaib\\source\\repos\\FarahProject\\FarahProject.infrastructure\\Services\\IdentityEmailSender.cs",
+              "RelativeToolTip": "FarahProject.infrastructure\\Services\\IdentityEmailSender.cs",
+              "ViewState": "AgIAABAAAAAAAAAAAAAqwBcAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-12-15T15:02:37.738Z",
+              "EditorCaption": "",
+              "OwnerCaption": "%2"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 20,
+              "Title": "SmtpOptions.cs",
+              "DocumentMoniker": "C:\\Users\\Abdelrahman Shoaib\\source\\repos\\FarahProject\\FarahProject.infrastructure\\Services\\SmtpOptions.cs",
+              "RelativeDocumentMoniker": "FarahProject.infrastructure\\Services\\SmtpOptions.cs",
+              "ToolTip": "C:\\Users\\Abdelrahman Shoaib\\source\\repos\\FarahProject\\FarahProject.infrastructure\\Services\\SmtpOptions.cs",
+              "RelativeToolTip": "FarahProject.infrastructure\\Services\\SmtpOptions.cs",
+              "ViewState": "AgIAAAMAAAAAAAAAAAAuwAYAAAAjAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-12-15T15:02:00.745Z",
+              "EditorCaption": "",
+              "OwnerCaption": "%2"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 23,
+              "Title": "FarahProject.Api",
+              "DocumentMoniker": "C:\\Users\\Abdelrahman Shoaib\\source\\repos\\FarahProject\\FarahProject\\FarahProject.Api.csproj",
+              "RelativeDocumentMoniker": "FarahProject\\FarahProject.Api.csproj",
+              "ToolTip": "C:\\Users\\Abdelrahman Shoaib\\source\\repos\\FarahProject\\FarahProject\\FarahProject.Api.csproj",
+              "RelativeToolTip": "FarahProject\\FarahProject.Api.csproj",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000758|",
+              "WhenOpened": "2026-12-15T14:26:22.77Z",
+              "EditorCaption": "",
+              "OwnerCaption": "FarahProject.Api"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 21,
+              "Title": "README.md",
+              "DocumentMoniker": "C:\\Users\\Abdelrahman Shoaib\\source\\repos\\FarahProject\\README.md",
+              "RelativeDocumentMoniker": "README.md",
+              "ToolTip": "C:\\Users\\Abdelrahman Shoaib\\source\\repos\\FarahProject\\README.md",
+              "RelativeToolTip": "README.md",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAA4AAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001818|",
+              "WhenOpened": "2026-12-15T14:15:29.068Z",
+              "EditorCaption": "",
+              "OwnerCaption": "%3"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 25,
+              "Title": "SmtpIdentityEmailSender.cs",
+              "DocumentMoniker": "C:\\Users\\Abdelrahman Shoaib\\source\\repos\\FarahProject\\FarahProject.infrastructure\\Services\\SmtpIdentityEmailSender.cs",
+              "RelativeDocumentMoniker": "FarahProject.infrastructure\\Services\\SmtpIdentityEmailSender.cs",
+              "ToolTip": "C:\\Users\\Abdelrahman Shoaib\\source\\repos\\FarahProject\\FarahProject.infrastructure\\Services\\SmtpIdentityEmailSender.cs",
+              "RelativeToolTip": "FarahProject.infrastructure\\Services\\SmtpIdentityEmailSender.cs",
+              "ViewState": "AgIAAEgAAAAAAAAAAAAAAFUAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-12-15T14:14:03.363Z",
+              "OwnerCaption": "%2"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 5,
+              "Title": "IUserRepo.cs",
+              "DocumentMoniker": "C:\\Users\\Abdelrahman Shoaib\\source\\repos\\FarahProject\\FarahProject.Application\\contracts\\Repository\\IUserRepo.cs",
+              "RelativeDocumentMoniker": "FarahProject.Application\\contracts\\Repository\\IUserRepo.cs",
+              "ToolTip": "C:\\Users\\Abdelrahman Shoaib\\source\\repos\\FarahProject\\FarahProject.Application\\contracts\\Repository\\IUserRepo.cs",
+              "RelativeToolTip": "FarahProject.Application\\contracts\\Repository\\IUserRepo.cs",
+              "ViewState": "AgIAAAoAAAAAAAAAAAAzwBEAAAA0AAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-12-14T18:39:53.405Z",
+              "EditorCaption": "",
+              "OwnerCaption": "%2"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 24,
+              "Title": "ResetPasswordRequestDto.cs",
+              "DocumentMoniker": "C:\\Users\\Abdelrahman Shoaib\\source\\repos\\FarahProject\\FarahProject.Application\\Dtos\\ResetPasswordRequestDto.cs",
+              "RelativeDocumentMoniker": "FarahProject.Application\\Dtos\\ResetPasswordRequestDto.cs",
+              "ToolTip": "C:\\Users\\Abdelrahman Shoaib\\source\\repos\\FarahProject\\FarahProject.Application\\Dtos\\ResetPasswordRequestDto.cs",
+              "RelativeToolTip": "FarahProject.Application\\Dtos\\ResetPasswordRequestDto.cs",
+              "ViewState": "AgIAAAYAAAAAAAAAAAAuwAoAAAAkAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-12-14T18:39:20.052Z",
+              "OwnerCaption": "%2"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 18,
+              "Title": "ForgotPasswordRequestDto.cs",
+              "DocumentMoniker": "C:\\Users\\Abdelrahman Shoaib\\source\\repos\\FarahProject\\FarahProject.Application\\Dtos\\ForgotPasswordRequestDto.cs",
+              "RelativeDocumentMoniker": "FarahProject.Application\\Dtos\\ForgotPasswordRequestDto.cs",
+              "ToolTip": "C:\\Users\\Abdelrahman Shoaib\\source\\repos\\FarahProject\\FarahProject.Application\\Dtos\\ForgotPasswordRequestDto.cs",
+              "RelativeToolTip": "FarahProject.Application\\Dtos\\ForgotPasswordRequestDto.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAoAAAAPAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-12-14T18:38:28.955Z",
+              "EditorCaption": "",
+              "OwnerCaption": "%2"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 11,
               "Title": "AddInfrastructureService.cs",
-              "DocumentMoniker": "C:\\Users\\Abdelrahman Shoaib\\source\\repos\\farah_web\\FarahProject\\FarahProject.infrastructure\\AddInfrastructureService.cs",
+              "DocumentMoniker": "C:\\Users\\Abdelrahman Shoaib\\source\\repos\\FarahProject\\FarahProject.infrastructure\\AddInfrastructureService.cs",
               "RelativeDocumentMoniker": "FarahProject.infrastructure\\AddInfrastructureService.cs",
-              "ToolTip": "C:\\Users\\Abdelrahman Shoaib\\source\\repos\\farah_web\\FarahProject\\FarahProject.infrastructure\\AddInfrastructureService.cs",
+              "ToolTip": "C:\\Users\\Abdelrahman Shoaib\\source\\repos\\FarahProject\\FarahProject.infrastructure\\AddInfrastructureService.cs",
               "RelativeToolTip": "FarahProject.infrastructure\\AddInfrastructureService.cs",
-              "ViewState": "AgIAAE4AAAAAAAAAAAAmwFcAAAAPAAAAAAAAAA==",
+              "ViewState": "AgIAACsAAAAAAAAAAAAQwBMAAABCAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
               "WhenOpened": "2026-12-14T13:13:59.26Z",
               "EditorCaption": "",
@@ -64,76 +402,80 @@
             },
             {
               "$type": "Document",
-              "DocumentIndex": 1,
+              "DocumentIndex": 0,
               "Title": "AuthenticationController.cs",
-              "DocumentMoniker": "C:\\Users\\Abdelrahman Shoaib\\source\\repos\\farah_web\\FarahProject\\FarahProject\\Controllers\\AuthenticationController.cs",
+              "DocumentMoniker": "C:\\Users\\Abdelrahman Shoaib\\source\\repos\\FarahProject\\FarahProject\\Controllers\\AuthenticationController.cs",
               "RelativeDocumentMoniker": "FarahProject\\Controllers\\AuthenticationController.cs",
-              "ToolTip": "C:\\Users\\Abdelrahman Shoaib\\source\\repos\\farah_web\\FarahProject\\FarahProject\\Controllers\\AuthenticationController.cs",
-              "RelativeToolTip": "FarahProject\\Controllers\\AuthenticationController.cs",
-              "ViewState": "AgIAABcAAAAAAAAAAAAmwCsAAABGAAAAAAAAAA==",
+              "ToolTip": "C:\\Users\\Abdelrahman Shoaib\\source\\repos\\FarahProject\\FarahProject\\Controllers\\AuthenticationController.cs*",
+              "RelativeToolTip": "FarahProject\\Controllers\\AuthenticationController.cs*",
+              "ViewState": "AgIAADoAAAAAAAAAAAAcwD8AAABbAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
               "WhenOpened": "2026-12-14T13:04:48.147Z",
+              "EditorCaption": "",
               "OwnerCaption": "%2"
             },
             {
               "$type": "Document",
-              "DocumentIndex": 2,
+              "DocumentIndex": 1,
               "Title": "UserServices.cs",
-              "DocumentMoniker": "C:\\Users\\Abdelrahman Shoaib\\source\\repos\\farah_web\\FarahProject\\FarahProject.Application\\UserServices.cs",
-              "RelativeDocumentMoniker": "FarahProject.Application\\UserServices.cs",
-              "ToolTip": "C:\\Users\\Abdelrahman Shoaib\\source\\repos\\farah_web\\FarahProject\\FarahProject.Application\\UserServices.cs",
-              "RelativeToolTip": "FarahProject.Application\\UserServices.cs",
-              "ViewState": "AgIAAAYAAAAAAAAAAAAAACMAAABbAAAAAAAAAA==",
+              "DocumentMoniker": "C:\\Users\\Abdelrahman Shoaib\\source\\repos\\FarahProject\\FarahProject.Application\\services\\UserServices.cs",
+              "RelativeDocumentMoniker": "FarahProject.Application\\services\\UserServices.cs",
+              "ToolTip": "C:\\Users\\Abdelrahman Shoaib\\source\\repos\\FarahProject\\FarahProject.Application\\services\\UserServices.cs",
+              "RelativeToolTip": "FarahProject.Application\\services\\UserServices.cs",
+              "ViewState": "AgIAAC4AAAAAAAAAAADwvzIAAABMAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
               "WhenOpened": "2026-12-14T13:04:03.253Z",
+              "EditorCaption": "",
               "OwnerCaption": "%2"
             },
             {
               "$type": "Document",
-              "DocumentIndex": 3,
+              "DocumentIndex": 26,
               "Title": "AddApplicationServices.cs",
-              "DocumentMoniker": "C:\\Users\\Abdelrahman Shoaib\\source\\repos\\farah_web\\FarahProject\\FarahProject.Application\\services\\AddApplicationServices.cs",
-              "RelativeDocumentMoniker": "FarahProject.Application\\services\\AddApplicationServices.cs",
-              "ToolTip": "C:\\Users\\Abdelrahman Shoaib\\source\\repos\\farah_web\\FarahProject\\FarahProject.Application\\services\\AddApplicationServices.cs",
-              "RelativeToolTip": "FarahProject.Application\\services\\AddApplicationServices.cs",
-              "ViewState": "AgIAAAMAAAAAAAAAAAAIwAoAAABFAAAAAAAAAA==",
+              "DocumentMoniker": "C:\\Users\\Abdelrahman Shoaib\\source\\repos\\FarahProject\\FarahProject.Application\\AddApplicationServices.cs",
+              "RelativeDocumentMoniker": "FarahProject.Application\\AddApplicationServices.cs",
+              "ToolTip": "C:\\Users\\Abdelrahman Shoaib\\source\\repos\\FarahProject\\FarahProject.Application\\AddApplicationServices.cs",
+              "RelativeToolTip": "FarahProject.Application\\AddApplicationServices.cs",
+              "ViewState": "AgIAAAQAAAAAAAAAAAAIwAsAAABFAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
               "WhenOpened": "2026-12-10T23:33:03.206Z",
               "OwnerCaption": "%2"
             },
             {
               "$type": "Document",
-              "DocumentIndex": 4,
+              "DocumentIndex": 2,
               "Title": "IUserService.cs",
-              "DocumentMoniker": "C:\\Users\\Abdelrahman Shoaib\\source\\repos\\farah_web\\FarahProject\\FarahProject.Application\\contracts\\services\\IUserService.cs",
+              "DocumentMoniker": "C:\\Users\\Abdelrahman Shoaib\\source\\repos\\FarahProject\\FarahProject.Application\\contracts\\services\\IUserService.cs",
               "RelativeDocumentMoniker": "FarahProject.Application\\contracts\\services\\IUserService.cs",
-              "ToolTip": "C:\\Users\\Abdelrahman Shoaib\\source\\repos\\farah_web\\FarahProject\\FarahProject.Application\\contracts\\services\\IUserService.cs",
+              "ToolTip": "C:\\Users\\Abdelrahman Shoaib\\source\\repos\\FarahProject\\FarahProject.Application\\contracts\\services\\IUserService.cs",
               "RelativeToolTip": "FarahProject.Application\\contracts\\services\\IUserService.cs",
-              "ViewState": "AgIAAAMAAAAAAAAAAAAAAA0AAACPAAAAAAAAAA==",
+              "ViewState": "AgIAAAoAAAAAAAAAAAAzwBEAAAA0AAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
               "WhenOpened": "2026-12-10T23:28:24.533Z",
+              "EditorCaption": "",
               "OwnerCaption": "%2"
             },
             {
               "$type": "Document",
-              "DocumentIndex": 5,
+              "DocumentIndex": 7,
               "Title": "LoginRequestDtos.cs",
-              "DocumentMoniker": "C:\\Users\\Abdelrahman Shoaib\\source\\repos\\farah_web\\FarahProject\\FarahProject.Application\\Dtos\\LoginRequestDtos.cs",
+              "DocumentMoniker": "C:\\Users\\Abdelrahman Shoaib\\source\\repos\\FarahProject\\FarahProject.Application\\Dtos\\LoginRequestDtos.cs",
               "RelativeDocumentMoniker": "FarahProject.Application\\Dtos\\LoginRequestDtos.cs",
-              "ToolTip": "C:\\Users\\Abdelrahman Shoaib\\source\\repos\\farah_web\\FarahProject\\FarahProject.Application\\Dtos\\LoginRequestDtos.cs",
+              "ToolTip": "C:\\Users\\Abdelrahman Shoaib\\source\\repos\\FarahProject\\FarahProject.Application\\Dtos\\LoginRequestDtos.cs",
               "RelativeToolTip": "FarahProject.Application\\Dtos\\LoginRequestDtos.cs",
-              "ViewState": "AgIAAAcAAAAAAAAAAAAUwBEAAAAEAAAAAAAAAA==",
+              "ViewState": "AgIAAAsAAAAAAAAAAAAywA8AAAAfAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
               "WhenOpened": "2026-12-10T23:20:10.452Z",
+              "EditorCaption": "",
               "OwnerCaption": "%2"
             },
             {
               "$type": "Document",
-              "DocumentIndex": 6,
+              "DocumentIndex": 27,
               "Title": "20261210151240_Create Display Name Prop in ApplicationUser.cs",
-              "DocumentMoniker": "C:\\Users\\Abdelrahman Shoaib\\source\\repos\\farah_web\\FarahProject\\FarahProject.infrastructure\\Migrations\\20261210151240_Create Display Name Prop in ApplicationUser.cs",
+              "DocumentMoniker": "C:\\Users\\Abdelrahman Shoaib\\source\\repos\\FarahProject\\FarahProject.infrastructure\\Migrations\\20261210151240_Create Display Name Prop in ApplicationUser.cs",
               "RelativeDocumentMoniker": "FarahProject.infrastructure\\Migrations\\20261210151240_Create Display Name Prop in ApplicationUser.cs",
-              "ToolTip": "C:\\Users\\Abdelrahman Shoaib\\source\\repos\\farah_web\\FarahProject\\FarahProject.infrastructure\\Migrations\\20261210151240_Create Display Name Prop in ApplicationUser.cs",
+              "ToolTip": "C:\\Users\\Abdelrahman Shoaib\\source\\repos\\FarahProject\\FarahProject.infrastructure\\Migrations\\20261210151240_Create Display Name Prop in ApplicationUser.cs",
               "RelativeToolTip": "FarahProject.infrastructure\\Migrations\\20261210151240_Create Display Name Prop in ApplicationUser.cs",
               "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
@@ -142,28 +484,30 @@
             },
             {
               "$type": "Document",
-              "DocumentIndex": 7,
+              "DocumentIndex": 4,
               "Title": "UserRepositoryImplemntation.cs",
-              "DocumentMoniker": "C:\\Users\\Abdelrahman Shoaib\\source\\repos\\farah_web\\FarahProject\\FarahProject.infrastructure\\Repository\\UserRepositoryImplemntation.cs",
+              "DocumentMoniker": "C:\\Users\\Abdelrahman Shoaib\\source\\repos\\FarahProject\\FarahProject.infrastructure\\Repository\\UserRepositoryImplemntation.cs",
               "RelativeDocumentMoniker": "FarahProject.infrastructure\\Repository\\UserRepositoryImplemntation.cs",
-              "ToolTip": "C:\\Users\\Abdelrahman Shoaib\\source\\repos\\farah_web\\FarahProject\\FarahProject.infrastructure\\Repository\\UserRepositoryImplemntation.cs",
+              "ToolTip": "C:\\Users\\Abdelrahman Shoaib\\source\\repos\\FarahProject\\FarahProject.infrastructure\\Repository\\UserRepositoryImplemntation.cs",
               "RelativeToolTip": "FarahProject.infrastructure\\Repository\\UserRepositoryImplemntation.cs",
-              "ViewState": "AgIAABMAAAAAAAAAAAA4wBsAAACbAAAAAAAAAA==",
+              "ViewState": "AgIAAP8BAAAAAAAAAAAAANsBAAAsAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
               "WhenOpened": "2026-12-10T15:02:07.191Z",
+              "EditorCaption": "",
               "OwnerCaption": "%2"
             },
             {
               "$type": "Document",
-              "DocumentIndex": 8,
+              "DocumentIndex": 14,
               "Title": "Program.cs",
-              "DocumentMoniker": "C:\\Users\\Abdelrahman Shoaib\\source\\repos\\farah_web\\FarahProject\\FarahProject\\Program.cs",
+              "DocumentMoniker": "C:\\Users\\Abdelrahman Shoaib\\source\\repos\\FarahProject\\FarahProject\\Program.cs",
               "RelativeDocumentMoniker": "FarahProject\\Program.cs",
-              "ToolTip": "C:\\Users\\Abdelrahman Shoaib\\source\\repos\\farah_web\\FarahProject\\FarahProject\\Program.cs",
+              "ToolTip": "C:\\Users\\Abdelrahman Shoaib\\source\\repos\\FarahProject\\FarahProject\\Program.cs",
               "RelativeToolTip": "FarahProject\\Program.cs",
-              "ViewState": "AgIAABgAAADAzMzMzMwwwB4AAABCAAAAAAAAAA==",
+              "ViewState": "AgIAAAwAAAAAAAAAAAAAABcAAAAAAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
               "WhenOpened": "2026-12-10T13:54:11.478Z",
+              "EditorCaption": "",
               "OwnerCaption": "%2"
             }
           ]

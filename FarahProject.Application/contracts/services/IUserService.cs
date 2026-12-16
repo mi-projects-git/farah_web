@@ -12,5 +12,9 @@ namespace FarahProject.Application.contracts.services
         Task<Result<UserResponseDtos>> RegisterAsync(UserRequestDtos registerDto, CancellationToken token);
         Task<Result<UserResponseDtos>> GoogleLoginAsync(GoogleLoginRequestDtos request, CancellationToken cancellationToken = default);
         Task<Result<bool>> ChangePasswordAsync(string userId, ChangePasswordRequestDto request, CancellationToken cancellationToken = default);
+        Task<Result<bool>> ForgotPasswordAsync(ForgotPasswordRequestDto request, CancellationToken cancellationToken = default);
+
+        Task<Result<bool>> ResetPasswordAsync(ResetPasswordRequestDto request, CancellationToken cancellationToken = default);
+        Task<Result<TokenResponseDto>> RefreshAsync(RefreshTokenRequestDto request,CancellationToken cancellationToken = default);
     }
 }

@@ -1,10 +1,11 @@
 ﻿using FarahProject.Application.contracts.services;
+using FarahProject.Application.services;
 using Microsoft.Extensions.DependencyInjection;
 using System;
 using System.Collections.Generic;
 using System.Text;
 
-namespace FarahProject.Application.services
+namespace FarahProject.Application
 {
     public static class AddApplicationServices
     {

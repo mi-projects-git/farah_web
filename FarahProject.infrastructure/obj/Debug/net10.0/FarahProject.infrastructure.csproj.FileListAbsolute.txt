@@ -12,6 +12,7 @@ C:\Users\Abdelrahman Shoaib\source\repos\FarahProject\FarahProject.infrastructur
 C:\Users\Abdelrahman Shoaib\source\repos\FarahProject\FarahProject.infrastructure\obj\Debug\net10.0\FarahProject.infrastructure.AssemblyInfoInputs.cache
 C:\Users\Abdelrahman Shoaib\source\repos\FarahProject\FarahProject.infrastructure\obj\Debug\net10.0\FarahProject.infrastructure.AssemblyInfo.cs
 C:\Users\Abdelrahman Shoaib\source\repos\FarahProject\FarahProject.infrastructure\obj\Debug\net10.0\FarahProject.infrastructure.csproj.CoreCompileInputs.cache
+C:\Users\Abdelrahman Shoaib\source\repos\FarahProject\FarahProject.infrastructure\obj\Debug\net10.0\FarahProject.infrastructure.sourcelink.json
 C:\Users\Abdelrahman Shoaib\source\repos\FarahProject\FarahProject.infrastructure\obj\Debug\net10.0\FarahPro.495F1FD5.Up2Date
 C:\Users\Abdelrahman Shoaib\source\repos\FarahProject\FarahProject.infrastructure\obj\Debug\net10.0\FarahProject.infrastructure.dll
 C:\Users\Abdelrahman Shoaib\source\repos\FarahProject\FarahProject.infrastructure\obj\Debug\net10.0\refint\FarahProject.infrastructure.dll

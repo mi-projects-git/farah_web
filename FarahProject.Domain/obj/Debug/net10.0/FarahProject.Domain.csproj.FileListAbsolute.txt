@@ -5,6 +5,7 @@ C:\Users\Abdelrahman Shoaib\source\repos\FarahProject\FarahProject.Domain\obj\De
 C:\Users\Abdelrahman Shoaib\source\repos\FarahProject\FarahProject.Domain\obj\Debug\net10.0\FarahProject.Domain.AssemblyInfoInputs.cache
 C:\Users\Abdelrahman Shoaib\source\repos\FarahProject\FarahProject.Domain\obj\Debug\net10.0\FarahProject.Domain.AssemblyInfo.cs
 C:\Users\Abdelrahman Shoaib\source\repos\FarahProject\FarahProject.Domain\obj\Debug\net10.0\FarahProject.Domain.csproj.CoreCompileInputs.cache
+C:\Users\Abdelrahman Shoaib\source\repos\FarahProject\FarahProject.Domain\obj\Debug\net10.0\FarahProject.Domain.sourcelink.json
 C:\Users\Abdelrahman Shoaib\source\repos\FarahProject\FarahProject.Domain\obj\Debug\net10.0\FarahProject.Domain.dll
 C:\Users\Abdelrahman Shoaib\source\repos\FarahProject\FarahProject.Domain\obj\Debug\net10.0\refint\FarahProject.Domain.dll
 C:\Users\Abdelrahman Shoaib\source\repos\FarahProject\FarahProject.Domain\obj\Debug\net10.0\FarahProject.Domain.pdb

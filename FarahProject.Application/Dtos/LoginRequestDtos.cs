@@ -13,7 +13,7 @@ namespace FarahProject.Application.Dtos
     {
         public string DisplayName { get; set; } = default!;
         public string Email { get; set; } = default!;
-        public string Token { get; set; } = default!;
+        public TokenResponseDto? Token { get; set; } = default!;
 
     }
 }

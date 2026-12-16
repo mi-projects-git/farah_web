@@ -10,7 +10,11 @@ C:\Users\Abdelrahman Shoaib\source\repos\FarahProject\FarahProject\bin\Debug\net
 C:\Users\Abdelrahman Shoaib\source\repos\FarahProject\FarahProject\bin\Debug\net10.0\FarahProject.Api.pdb
 C:\Users\Abdelrahman Shoaib\source\repos\FarahProject\FarahProject\bin\Debug\net10.0\Azure.Core.dll
 C:\Users\Abdelrahman Shoaib\source\repos\FarahProject\FarahProject\bin\Debug\net10.0\Azure.Identity.dll
+C:\Users\Abdelrahman Shoaib\source\repos\FarahProject\FarahProject\bin\Debug\net10.0\Google.Apis.dll
+C:\Users\Abdelrahman Shoaib\source\repos\FarahProject\FarahProject\bin\Debug\net10.0\Google.Apis.Auth.dll
+C:\Users\Abdelrahman Shoaib\source\repos\FarahProject\FarahProject\bin\Debug\net10.0\Google.Apis.Core.dll
 C:\Users\Abdelrahman Shoaib\source\repos\FarahProject\FarahProject\bin\Debug\net10.0\Humanizer.dll
+C:\Users\Abdelrahman Shoaib\source\repos\FarahProject\FarahProject\bin\Debug\net10.0\MailKit.dll
 C:\Users\Abdelrahman Shoaib\source\repos\FarahProject\FarahProject\bin\Debug\net10.0\Microsoft.AspNetCore.Authentication.JwtBearer.dll
 C:\Users\Abdelrahman Shoaib\source\repos\FarahProject\FarahProject\bin\Debug\net10.0\Microsoft.AspNetCore.Identity.EntityFrameworkCore.dll
 C:\Users\Abdelrahman Shoaib\source\repos\FarahProject\FarahProject\bin\Debug\net10.0\Microsoft.AspNetCore.OpenApi.dll
@@ -43,8 +47,12 @@ C:\Users\Abdelrahman Shoaib\source\repos\FarahProject\FarahProject\bin\Debug\net
 C:\Users\Abdelrahman Shoaib\source\repos\FarahProject\FarahProject\bin\Debug\net10.0\Microsoft.OpenApi.dll
 C:\Users\Abdelrahman Shoaib\source\repos\FarahProject\FarahProject\bin\Debug\net10.0\Microsoft.SqlServer.Server.dll
 C:\Users\Abdelrahman Shoaib\source\repos\FarahProject\FarahProject\bin\Debug\net10.0\Microsoft.VisualStudio.SolutionPersistence.dll
+C:\Users\Abdelrahman Shoaib\source\repos\FarahProject\FarahProject\bin\Debug\net10.0\MimeKit.Core.dll
 C:\Users\Abdelrahman Shoaib\source\repos\FarahProject\FarahProject\bin\Debug\net10.0\Mono.TextTemplating.dll
 C:\Users\Abdelrahman Shoaib\source\repos\FarahProject\FarahProject\bin\Debug\net10.0\Newtonsoft.Json.dll
+C:\Users\Abdelrahman Shoaib\source\repos\FarahProject\FarahProject\bin\Debug\net10.0\Swashbuckle.AspNetCore.Swagger.dll
+C:\Users\Abdelrahman Shoaib\source\repos\FarahProject\FarahProject\bin\Debug\net10.0\Swashbuckle.AspNetCore.SwaggerGen.dll
+C:\Users\Abdelrahman Shoaib\source\repos\FarahProject\FarahProject\bin\Debug\net10.0\Swashbuckle.AspNetCore.SwaggerUI.dll
 C:\Users\Abdelrahman Shoaib\source\repos\FarahProject\FarahProject\bin\Debug\net10.0\System.ClientModel.dll
 C:\Users\Abdelrahman Shoaib\source\repos\FarahProject\FarahProject\bin\Debug\net10.0\System.CodeDom.dll
 C:\Users\Abdelrahman Shoaib\source\repos\FarahProject\FarahProject\bin\Debug\net10.0\System.Composition.AttributedModel.dll
@@ -54,6 +62,7 @@ C:\Users\Abdelrahman Shoaib\source\repos\FarahProject\FarahProject\bin\Debug\net
 C:\Users\Abdelrahman Shoaib\source\repos\FarahProject\FarahProject\bin\Debug\net10.0\System.Composition.TypedParts.dll
 C:\Users\Abdelrahman Shoaib\source\repos\FarahProject\FarahProject\bin\Debug\net10.0\System.Configuration.ConfigurationManager.dll
 C:\Users\Abdelrahman Shoaib\source\repos\FarahProject\FarahProject\bin\Debug\net10.0\System.IdentityModel.Tokens.Jwt.dll
+C:\Users\Abdelrahman Shoaib\source\repos\FarahProject\FarahProject\bin\Debug\net10.0\System.Management.dll
 C:\Users\Abdelrahman Shoaib\source\repos\FarahProject\FarahProject\bin\Debug\net10.0\System.Memory.Data.dll
 C:\Users\Abdelrahman Shoaib\source\repos\FarahProject\FarahProject\bin\Debug\net10.0\System.Security.Cryptography.ProtectedData.dll
 C:\Users\Abdelrahman Shoaib\source\repos\FarahProject\FarahProject\bin\Debug\net10.0\cs\Microsoft.CodeAnalysis.resources.dll
@@ -145,6 +154,7 @@ C:\Users\Abdelrahman Shoaib\source\repos\FarahProject\FarahProject\bin\Debug\net
 C:\Users\Abdelrahman Shoaib\source\repos\FarahProject\FarahProject\bin\Debug\net10.0\runtimes\win-arm64\native\msalruntime_arm64.dll
 C:\Users\Abdelrahman Shoaib\source\repos\FarahProject\FarahProject\bin\Debug\net10.0\runtimes\win-x64\native\msalruntime.dll
 C:\Users\Abdelrahman Shoaib\source\repos\FarahProject\FarahProject\bin\Debug\net10.0\runtimes\win-x86\native\msalruntime_x86.dll
+C:\Users\Abdelrahman Shoaib\source\repos\FarahProject\FarahProject\bin\Debug\net10.0\runtimes\win\lib\net7.0\System.Management.dll
 C:\Users\Abdelrahman Shoaib\source\repos\FarahProject\FarahProject\bin\Debug\net10.0\FarahProject.Application.dll
 C:\Users\Abdelrahman Shoaib\source\repos\FarahProject\FarahProject\bin\Debug\net10.0\FarahProject.Domain.dll
 C:\Users\Abdelrahman Shoaib\source\repos\FarahProject\FarahProject\bin\Debug\net10.0\FarahProject.infrastructure.dll
@@ -164,6 +174,7 @@ C:\Users\Abdelrahman Shoaib\source\repos\FarahProject\FarahProject\obj\Debug\net
 C:\Users\Abdelrahman Shoaib\source\repos\FarahProject\FarahProject\obj\Debug\net10.0\FarahProject.Api.csproj.CoreCompileInputs.cache
 C:\Users\Abdelrahman Shoaib\source\repos\FarahProject\FarahProject\obj\Debug\net10.0\FarahProject.Api.MvcApplicationPartsAssemblyInfo.cs
 C:\Users\Abdelrahman Shoaib\source\repos\FarahProject\FarahProject\obj\Debug\net10.0\FarahProject.Api.MvcApplicationPartsAssemblyInfo.cache
+C:\Users\Abdelrahman Shoaib\source\repos\FarahProject\FarahProject\obj\Debug\net10.0\FarahProject.Api.sourcelink.json
 C:\Users\Abdelrahman Shoaib\source\repos\FarahProject\FarahProject\obj\Debug\net10.0\rjimswa.dswa.cache.json
 C:\Users\Abdelrahman Shoaib\source\repos\FarahProject\FarahProject\obj\Debug\net10.0\rjsmrazor.dswa.cache.json
 C:\Users\Abdelrahman Shoaib\source\repos\FarahProject\FarahProject\obj\Debug\net10.0\rjsmcshtml.dswa.cache.json
@@ -171,7 +182,7 @@ C:\Users\Abdelrahman Shoaib\source\repos\FarahProject\FarahProject\obj\Debug\net
 C:\Users\Abdelrahman Shoaib\source\repos\FarahProject\FarahProject\obj\Debug\net10.0\scopedcss\scopedcss.cache
 C:\Users\Abdelrahman Shoaib\source\repos\FarahProject\FarahProject\obj\Debug\net10.0\scopedcss\bundle\FarahProject.Api.styles.css
 C:\Users\Abdelrahman Shoaib\source\repos\FarahProject\FarahProject\obj\Debug\net10.0\compressed\5b4anuz94d-{0}-rjdcloqhyr-rjdcloqhyr.gz
-C:\Users\Abdelrahman Shoaib\source\repos\FarahProject\FarahProject\obj\Debug\net10.0\compressed\7q5tr27r6q-{0}-gvzk220tfp-gvzk220tfp.gz
+C:\Users\Abdelrahman Shoaib\source\repos\FarahProject\FarahProject\obj\Debug\net10.0\compressed\7q5tr27r6q-{0}-uwhg59nisk-uwhg59nisk.gz
 C:\Users\Abdelrahman Shoaib\source\repos\FarahProject\FarahProject\obj\Debug\net10.0\compressed\smh3kbwlkz-{0}-j1ysqm8v3j-j1ysqm8v3j.gz
 C:\Users\Abdelrahman Shoaib\source\repos\FarahProject\FarahProject\obj\Debug\net10.0\compressed\94zgpxtnsa-{0}-s4lgjzma9z-s4lgjzma9z.gz
 C:\Users\Abdelrahman Shoaib\source\repos\FarahProject\FarahProject\obj\Debug\net10.0\staticwebassets.build.json
@@ -186,11 +197,3 @@ C:\Users\Abdelrahman Shoaib\source\repos\FarahProject\FarahProject\obj\Debug\net
 C:\Users\Abdelrahman Shoaib\source\repos\FarahProject\FarahProject\obj\Debug\net10.0\FarahProject.Api.pdb
 C:\Users\Abdelrahman Shoaib\source\repos\FarahProject\FarahProject\obj\Debug\net10.0\FarahProject.Api.genruntimeconfig.cache
 C:\Users\Abdelrahman Shoaib\source\repos\FarahProject\FarahProject\obj\Debug\net10.0\ref\FarahProject.Api.dll
-C:\Users\Abdelrahman Shoaib\source\repos\FarahProject\FarahProject\bin\Debug\net10.0\Swashbuckle.AspNetCore.Swagger.dll
-C:\Users\Abdelrahman Shoaib\source\repos\FarahProject\FarahProject\bin\Debug\net10.0\Swashbuckle.AspNetCore.SwaggerGen.dll
-C:\Users\Abdelrahman Shoaib\source\repos\FarahProject\FarahProject\bin\Debug\net10.0\Swashbuckle.AspNetCore.SwaggerUI.dll
-C:\Users\Abdelrahman Shoaib\source\repos\FarahProject\FarahProject\bin\Debug\net10.0\Google.Apis.dll
-C:\Users\Abdelrahman Shoaib\source\repos\FarahProject\FarahProject\bin\Debug\net10.0\Google.Apis.Auth.dll
-C:\Users\Abdelrahman Shoaib\source\repos\FarahProject\FarahProject\bin\Debug\net10.0\Google.Apis.Core.dll
-C:\Users\Abdelrahman Shoaib\source\repos\FarahProject\FarahProject\bin\Debug\net10.0\System.Management.dll
-C:\Users\Abdelrahman Shoaib\source\repos\FarahProject\FarahProject\bin\Debug\net10.0\runtimes\win\lib\net7.0\System.Management.dll

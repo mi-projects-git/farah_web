@@ -6,7 +6,7 @@ using System;
 using System.Collections.Generic;
 using System.Text;
 
-namespace FarahProject.Application
+namespace FarahProject.Application.services
 {
     public class UserServices : IUserService
 
@@ -34,6 +34,21 @@ namespace FarahProject.Application
         public async Task<Result<bool>> ChangePasswordAsync(string userId, ChangePasswordRequestDto request, CancellationToken cancellationToken = default)
         {
             return await _userRepo.ChangePasswordAsync(userId, request, cancellationToken);
+        }
+
+        public async Task<Result<bool>> ForgotPasswordAsync(ForgotPasswordRequestDto request, CancellationToken cancellationToken = default)
+        {
+            return await _userRepo.ForgotPasswordAsync(request, cancellationToken);
+        }
+
+        public async Task<Result<bool>> ResetPasswordAsync(ResetPasswordRequestDto request, CancellationToken cancellationToken = default)
+        {
+            return await _userRepo.ResetPasswordAsync(request, cancellationToken);
+        }
+
+        public async Task<Result<TokenResponseDto>> RefreshAsync(RefreshTokenRequestDto request, CancellationToken cancellationToken = default)
+        {
+            return await _userRepo.RefreshAsync(request, cancellationToken);
         }
     }
 }

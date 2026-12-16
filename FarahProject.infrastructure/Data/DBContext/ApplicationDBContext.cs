@@ -10,6 +10,7 @@ namespace FarahProject.infrastructure.Data.DBContext
 {
     public class ApplicationDBContext : IdentityDbContext<ApplicationUser>
     {
+        public DbSet<RefreshToken> RefreshTokens => Set<RefreshToken>();
         public ApplicationDBContext(DbContextOptions<ApplicationDBContext> options) : base(options)
         {
         }
@@ -18,7 +19,10 @@ namespace FarahProject.infrastructure.Data.DBContext
             base.OnModelCreating(builder);
             builder.Entity<ApplicationUser>().Property(u => u.isActive).HasDefaultValue(true);
             builder.Entity<ApplicationUser>().Property(u => u.CreatedAt).HasDefaultValueSql("SYSUTCDATETIME()");
-            //builder.ApplyConfigurationsFromAssembly(typeof(ApplicationDBContext).Assembly);
+            
+
+            builder.ApplyConfigurationsFromAssembly(typeof(ApplicationDBContext).Assembly);
         }
+        
     }
 }

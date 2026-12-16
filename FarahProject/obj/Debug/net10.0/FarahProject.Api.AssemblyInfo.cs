@@ -11,10 +11,11 @@
 using System;
 using System.Reflection;
 
+[assembly: Microsoft.Extensions.Configuration.UserSecrets.UserSecretsIdAttribute("234bd656-efd3-418a-a9b1-fd2865228379")]
 [assembly: System.Reflection.AssemblyCompanyAttribute("FarahProject.Api")]
 [assembly: System.Reflection.AssemblyConfigurationAttribute("Debug")]
 [assembly: System.Reflection.AssemblyFileVersionAttribute("1.0.0.0")]
-[assembly: System.Reflection.AssemblyInformationalVersionAttribute("1.0.0+01cfc565a7e93e71efccda699c21152ce1a167ea")]
+[assembly: System.Reflection.AssemblyInformationalVersionAttribute("1.0.0+5ff4b505cd2c647fcb6f1a5e2afe4973c8a96421")]
 [assembly: System.Reflection.AssemblyProductAttribute("FarahProject.Api")]
 [assembly: System.Reflection.AssemblyTitleAttribute("FarahProject.Api")]
 [assembly: System.Reflection.AssemblyVersionAttribute("1.0.0.0")]
