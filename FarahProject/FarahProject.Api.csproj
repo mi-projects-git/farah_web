@@ -20,4 +20,8 @@
     <ProjectReference Include="..\FarahProject.infrastructure\FarahProject.infrastructure.csproj" />
   </ItemGroup>
 
+  <ItemGroup>
+    <Folder Include="wwwroot\uploads\1c17b23e-b9ed-4de0-b490-25883959f7f2\" />
+  </ItemGroup>
+
 </Project>

@@ -3,6 +3,7 @@ using FarahProject.Application.contracts;
 using FarahProject.Application.contracts.Repository;
 using FarahProject.infrastructure.Data.DBContext;
 using FarahProject.infrastructure.Data.Entities;
+using FarahProject.infrastructure.profile;
 using FarahProject.infrastructure.Repository;
 using FarahProject.infrastructure.Services;
 using Microsoft.AspNetCore.Authentication.JwtBearer;
@@ -27,6 +28,8 @@ namespace FarahProject.infrastructure
                     configuration.GetConnectionString("DefaultConnection")));
             services.AddScoped<IJwtCreator, JwtCreator>();
             services.AddScoped<IUserRepo, UserRepositoryImplemntation>();
+            services.AddScoped<IImageRepo, ImageRepo>();
+            services.AddAutoMapper(option=>option.AddProfile(new GetDataOfUserProfile()),typeof(GetDataOfUserProfile).Assembly);
 
             // Data Protection Configuration
             services.AddDataProtection();

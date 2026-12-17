@@ -65,6 +65,32 @@
   },
   {
     "ContainingType": "FarahProject.Api.Controllers.AuthenticationController",
+    "Method": "GetProfileData",
+    "RelativePath": "api/Authentication/profile",
+    "HttpMethod": "GET",
+    "IsController": true,
+    "Order": 0,
+    "Parameters": [],
+    "ReturnTypes": []
+  },
+  {
+    "ContainingType": "FarahProject.Api.Controllers.AuthenticationController",
+    "Method": "UpdateProfile",
+    "RelativePath": "api/Authentication/profile",
+    "HttpMethod": "PUT",
+    "IsController": true,
+    "Order": 0,
+    "Parameters": [
+      {
+        "Name": "request",
+        "Type": "FarahProject.Application.Dtos.UpdateProfileRequestDto",
+        "IsRequired": true
+      }
+    ],
+    "ReturnTypes": []
+  },
+  {
+    "ContainingType": "FarahProject.Api.Controllers.AuthenticationController",
     "Method": "Refresh",
     "RelativePath": "api/Authentication/refresh",
     "HttpMethod": "POST",
@@ -107,6 +133,22 @@
         "Name": "request",
         "Type": "FarahProject.Application.Dtos.ResetPasswordRequestDto",
         "IsRequired": true
+      }
+    ],
+    "ReturnTypes": []
+  },
+  {
+    "ContainingType": "FarahProject.Api.Controllers.AuthenticationController",
+    "Method": "UploadImage",
+    "RelativePath": "api/Authentication/upload-image",
+    "HttpMethod": "POST",
+    "IsController": true,
+    "Order": 0,
+    "Parameters": [
+      {
+        "Name": "Image",
+        "Type": "Microsoft.AspNetCore.Http.IFormFile",
+        "IsRequired": false
       }
     ],
     "ReturnTypes": []

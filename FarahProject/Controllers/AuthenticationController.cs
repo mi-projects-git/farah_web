@@ -3,8 +3,8 @@ using FarahProject.Application.contracts.services;
 using FarahProject.Application.Dtos;
 using Microsoft.AspNetCore.Authorization;
 using Microsoft.AspNetCore.Http;
-using Microsoft.AspNetCore.Identity.Data;
 using Microsoft.AspNetCore.Mvc;
+using StockManagment.Application.common;
 using System.Security.Claims;
 
 namespace FarahProject.Api.Controllers
@@ -64,6 +64,36 @@ namespace FarahProject.Api.Controllers
         public async Task<IActionResult> Refresh([FromBody] RefreshTokenRequestDto request,CancellationToken cancellationToken)
         {
             var result = await _userService.RefreshAsync(request, cancellationToken);
+            return HandleResult(result);
+        }
+        [HttpPost("upload-image")]
+        [Authorize]
+        public async Task<IActionResult> UploadImage([FromForm] UploadProfileImageRequest image, CancellationToken cancellationToken = default)
+        {
+            var userId = User.FindFirst(ClaimTypes.NameIdentifier)?.Value;
+            Result<string> result = await _userService.UplaodUserImage(userId, image, cancellationToken);
+            return HandleResult(result);
+        }
+        [HttpGet("profile")]
+        [Authorize]
+        public async Task<IActionResult> GetProfileData(CancellationToken cancellationToken = default)
+        {
+            var userId = User.FindFirst(ClaimTypes.NameIdentifier)?.Value;
+            Result<GetProfileDataDto> result = await _userService.GetUserProfileAsync(userId, cancellationToken);
+            return HandleResult(result);
+        }
+
+        [HttpPut("profile")]
+        [Authorize]
+        public async Task<IActionResult> UpdateProfile([FromBody] UpdateProfileRequestDto request, CancellationToken cancellationToken = default)
+        {
+            var userId = User.FindFirst(ClaimTypes.NameIdentifier)?.Value;
+            if (userId is null)
+            {
+                return Unauthorized();
+            }
+
+            var result = await _userService.UpdateUserProfileAsync(userId, request, cancellationToken);
             return HandleResult(result);
         }
     }

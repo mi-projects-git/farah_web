@@ -8,6 +8,7 @@
     ".NETCoreApp,Version=v10.0": {
       "FarahProject.infrastructure/1.0.0": {
         "dependencies": {
+          "AutoMapper": "17.0.0",
           "FarahProject.Application": "1.0.0",
           "Google.Apis.Auth": "1.79.0",
           "MailKit": "5.1.0",
@@ -20,6 +21,18 @@
         },
         "runtime": {
           "FarahProject.infrastructure.dll": {}
+        }
+      },
+      "AutoMapper/17.0.0": {
+        "dependencies": {
+          "Microsoft.IdentityModel.JsonWebTokens": "8.19.2"
+        },
+        "runtime": {
+          "lib/net10.0/AutoMapper.dll": {
+            "assemblyVersion": "17.0.0.0",
+            "fileVersion": "17.0.0.0",
+            "localPath": "AutoMapper.dll"
+          }
         }
       },
       "Azure.Core/1.50.0": {
@@ -1076,6 +1089,13 @@
       "type": "project",
       "serviceable": false,
       "sha512": ""
+    },
+    "AutoMapper/17.0.0": {
+      "type": "package",
+      "serviceable": true,
+      "sha512": "sha512-SQaIR+EKMkvyPqO1siHJXk286tjSSVSpZavFYxhMV4eq9DAL8sXMjNwqEZcu+C1R52aucNEnPkphhtGpGqoTVA==",
+      "path": "automapper/17.0.0",
+      "hashPath": "automapper.17.0.0.nupkg.sha512"
     },
     "Azure.Core/1.50.0": {
       "type": "package",

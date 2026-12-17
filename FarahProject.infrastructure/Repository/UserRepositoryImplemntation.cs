@@ -1,4 +1,5 @@
-﻿using FarahProject.Application.contracts;
+﻿using AutoMapper;
+using FarahProject.Application.contracts;
 using FarahProject.Application.contracts.Repository;
 using FarahProject.Application.Dtos;
 using FarahProject.infrastructure.Data.DBContext;
@@ -25,6 +26,8 @@ namespace FarahProject.infrastructure.Repository
         private readonly IEmailSender<ApplicationUser> _emailSender;
         private readonly IConfiguration _configuration;
         private readonly ILogger<UserRepositoryImplemntation> _logger;
+        private readonly IImageRepo _imageRepo;
+        private readonly IMapper _mapper;
 
         public UserRepositoryImplemntation(
               ApplicationDBContext context,
@@ -33,7 +36,8 @@ namespace FarahProject.infrastructure.Repository
               IOptions<GoogleSettings> googleSettings,
               IEmailSender<ApplicationUser> emailSender,
               IConfiguration configuration,
-              ILogger<UserRepositoryImplemntation> logger)
+              ILogger<UserRepositoryImplemntation> logger,
+              IImageRepo imageRepo, IMapper mapper)
         {
             _context = context;
             _userManager = userManager;
@@ -42,6 +46,8 @@ namespace FarahProject.infrastructure.Repository
             _emailSender = emailSender;
             _configuration = configuration;
             _logger = logger;
+            _imageRepo = imageRepo;
+            _mapper = mapper;
         }
 
         public async Task<Result<bool>> ChangePasswordAsync(string userId, ChangePasswordRequestDto request, CancellationToken cancellationToken = default)
@@ -439,9 +445,7 @@ namespace FarahProject.infrastructure.Repository
 
             return new TokenResponseDto(accessToken, refreshToken, expiresAtUtc);
         }
-        public async Task<Result<TokenResponseDto>> RefreshAsync(
-    RefreshTokenRequestDto request,
-    CancellationToken cancellationToken = default)
+        public async Task<Result<TokenResponseDto>> RefreshAsync(RefreshTokenRequestDto request,CancellationToken cancellationToken = default)
         {
             var invalidToken = Error.Failure(
                 "Auth.InvalidRefreshToken",
@@ -456,6 +460,7 @@ namespace FarahProject.infrastructure.Repository
 
             await using var transaction =
                 await _context.Database.BeginTransactionAsync(cancellationToken);
+
 
             var currentToken = await _context.RefreshTokens
                 .AsNoTracking()
@@ -519,6 +524,128 @@ namespace FarahProject.infrastructure.Repository
             await transaction.CommitAsync(cancellationToken);
 
             return Result<TokenResponseDto>.Success(tokens);
+        }
+
+        public async Task<Result<string>> UplaodUserImage(string userId, UploadProfileImageRequest image, CancellationToken cancellationToken = default)
+        {
+            var user =await _userManager.FindByIdAsync(userId);
+            if (user is null)
+            {
+                return Result<string>.Failure(Error.NotFound("ErrorType.notFound", "User not found."));
+            }
+            var imagePath = await _imageRepo.SaveImageAsync(image.Image, userId);
+            if(imagePath is null)
+            {
+                return Result<string>.Failure(Error.Failure("ErrorType.internalError", "Failed to save image."));
+            }
+            var previousImageUrl = user.ImageURl;
+            user.ImageURl = imagePath;
+            var updateResult = await _userManager.UpdateAsync(user);
+
+            if (!updateResult.Succeeded)
+            {
+                user.ImageURl = previousImageUrl;
+
+                 
+                var filePath = Path.Combine(
+                    "wwwroot", "uploads", user.Id, Path.GetFileName(imagePath));
+
+                File.Delete(filePath);
+
+                return Result<string>.Failure(
+                    Error.Failure("User.ImageUpdateFailed", "Could not update the profile image."));
+            }
+            else
+            {
+                var filePath2 = Path.Combine(
+              "wwwroot", "uploads", user.Id, Path.GetFileName(previousImageUrl));
+                File.Delete(filePath2);
+                return Result<string>.Success(imagePath);
+            }
+       
+        }
+
+        public async Task<Result<GetProfileDataDto>> GetUserProfileAsync(string userId, CancellationToken cancellationToken = default)
+        {
+            var user = await _userManager.FindByIdAsync(userId);
+            if (user is null)
+            {
+                return Result<GetProfileDataDto>.Failure(Error.NotFound("ErrorType.notFound", "User not found."));
+            }
+
+            var profileData= _mapper.Map<GetProfileDataDto>(user);
+            return Result<GetProfileDataDto>.Success(profileData);
+
+        }
+
+        public async Task<Result<GetProfileDataDto>> UpdateUserProfileAsync(string userId, UpdateProfileRequestDto request, CancellationToken cancellationToken = default)
+        {
+            cancellationToken.ThrowIfCancellationRequested();
+
+            var user = await _userManager.FindByIdAsync(userId);
+            if (user is null)
+            {
+                return Result<GetProfileDataDto>.Failure(Error.NotFound("ErrorType.notFound", "User not found."));
+            }
+
+            if (request.DisplayName is null && request.UserName is null && request.Email is null && request.PhoneNumber is null)
+            {
+                return Result<GetProfileDataDto>.Failure(
+                    Error.Validation("User.ProfileUpdateEmpty", "At least one profile field must be provided."));
+            }
+
+            if ((request.DisplayName is not null && string.IsNullOrWhiteSpace(request.DisplayName)) ||
+                (request.UserName is not null && string.IsNullOrWhiteSpace(request.UserName)) ||
+                (request.Email is not null && string.IsNullOrWhiteSpace(request.Email)) ||
+                (request.PhoneNumber is not null && string.IsNullOrWhiteSpace(request.PhoneNumber)))
+            {
+                return Result<GetProfileDataDto>.Failure(
+                    Error.Validation("User.ProfileUpdateInvalid", "Provided profile fields cannot be empty."));
+            }
+
+            if (request.Email is not null)
+            {
+                var existingEmail = await _userManager.FindByEmailAsync(request.Email);
+                if (existingEmail is not null && existingEmail.Id != user.Id)
+                {
+                    return Result<GetProfileDataDto>.Failure(
+                        Error.Conflict("ErrorType.conflict", "A user with this email already exists."));
+                }
+
+                user.Email = request.Email;
+            }
+
+            if (request.UserName is not null)
+            {
+                var existingUserName = await _userManager.FindByNameAsync(request.UserName);
+                if (existingUserName is not null && existingUserName.Id != user.Id)
+                {
+                    return Result<GetProfileDataDto>.Failure(
+                        Error.Conflict("ErrorType.conflict", "A user with this username already exists."));
+                }
+
+                user.UserName = request.UserName;
+            }
+
+            if (request.DisplayName is not null)
+            {
+                user.DisplayName = request.DisplayName;
+            }
+
+            if (request.PhoneNumber is not null)
+            {
+                user.PhoneNumber = request.PhoneNumber;
+            }
+
+            var updateResult = await _userManager.UpdateAsync(user);
+            if (!updateResult.Succeeded)
+            {
+                var errors = string.Join(", ", updateResult.Errors.Select(error => error.Description));
+                return Result<GetProfileDataDto>.Failure(
+                    Error.Validation("User.ProfileUpdateFailed", errors));
+            }
+
+            return Result<GetProfileDataDto>.Success(_mapper.Map<GetProfileDataDto>(user));
         }
     }
 }

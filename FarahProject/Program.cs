@@ -2,6 +2,7 @@ using AcadmyCourses.IDentity.Inftustucture.JWT;
 using FarahProject.Application;
 using FarahProject.infrastructure;
 using FarahProject.infrastructure.Data.Entities;
+using FarahProject.infrastructure.profile;
 using FarahProject.infrastructure.Services;
 using Microsoft.AspNetCore.Identity;
 using Microsoft.OpenApi;
@@ -30,6 +31,8 @@ namespace FarahProject.Api
             // JWT Settings
             builder.Services.Configure<JwtSettings>(
                 builder.Configuration.GetSection("JwtSettings"));
+            builder.Services.Configure<FileStorage>(
+                builder.Configuration.GetSection("FileStorage"));
             builder.Services.Configure<GoogleSettings>(
                 builder.Configuration.GetSection("GoogleSettings"));
             builder.Services.Configure<IdentityOptions>(options =>
@@ -108,6 +111,7 @@ namespace FarahProject.Api
             app.UseAuthorization();
 
             app.MapControllers();
+            app.UseStaticFiles();
 
             app.Run();
         }

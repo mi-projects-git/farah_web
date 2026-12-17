@@ -12,7 +12,8 @@ namespace FarahProject.infrastructure.Data.Entities
         public bool isActive { get; set; } = true;
 
         public DateTime CreatedAt { get; set; }
-      public   ApplicationUser()
+        public string? ImageURl { get; set; }=default!;
+        public   ApplicationUser()
         {
             EmailConfirmed = true;
         }

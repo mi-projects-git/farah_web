@@ -50,5 +50,21 @@ namespace FarahProject.Application.services
         {
             return await _userRepo.RefreshAsync(request, cancellationToken);
         }
+
+        public async  Task<Result<string>> UplaodUserImage(string userId, UploadProfileImageRequest image, CancellationToken cancellationToken = default)
+        {
+            return await _userRepo.UplaodUserImage(userId, image, cancellationToken);
+        }
+        
+        public async Task<Result<GetProfileDataDto>> GetUserProfileAsync(string userId, CancellationToken cancellationToken = default)
+        {
+            return await _userRepo.GetUserProfileAsync(userId, cancellationToken);
+        }
+
+        public async Task<Result<GetProfileDataDto>> UpdateUserProfileAsync(string userId, UpdateProfileRequestDto request, CancellationToken cancellationToken = default)
+        {
+            return await _userRepo.UpdateUserProfileAsync(userId, request, cancellationToken);
+        }
+
     }
 }

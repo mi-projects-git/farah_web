@@ -197,3 +197,4 @@ C:\Users\Abdelrahman Shoaib\source\repos\FarahProject\FarahProject\obj\Debug\net
 C:\Users\Abdelrahman Shoaib\source\repos\FarahProject\FarahProject\obj\Debug\net10.0\FarahProject.Api.pdb
 C:\Users\Abdelrahman Shoaib\source\repos\FarahProject\FarahProject\obj\Debug\net10.0\FarahProject.Api.genruntimeconfig.cache
 C:\Users\Abdelrahman Shoaib\source\repos\FarahProject\FarahProject\obj\Debug\net10.0\ref\FarahProject.Api.dll
+C:\Users\Abdelrahman Shoaib\source\repos\FarahProject\FarahProject\bin\Debug\net10.0\AutoMapper.dll

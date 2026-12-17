@@ -16,5 +16,9 @@ namespace FarahProject.Application.contracts.Repository
 
         Task<Result<bool>> ResetPasswordAsync(ResetPasswordRequestDto request,CancellationToken cancellationToken = default);
         Task<Result<TokenResponseDto>> RefreshAsync(RefreshTokenRequestDto request,CancellationToken cancellationToken = default);
+        Task<Result<string>> UplaodUserImage(string userId,UploadProfileImageRequest image , CancellationToken cancellationToken = default);
+        Task<Result<GetProfileDataDto>> GetUserProfileAsync(string userId, CancellationToken cancellationToken = default);
+        Task<Result<GetProfileDataDto>> UpdateUserProfileAsync(string userId, UpdateProfileRequestDto request, CancellationToken cancellationToken = default);
+
     }
 }

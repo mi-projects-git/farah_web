@@ -1,9 +1,10 @@
 {
   "version": 2,
-  "dgSpecHash": "WvWcC3UFNTc=",
+  "dgSpecHash": "avxo6wy4HIE=",
   "success": true,
   "projectFilePath": "C:\\Users\\Abdelrahman Shoaib\\source\\repos\\FarahProject\\FarahProject\\FarahProject.Api.csproj",
   "expectedPackageFiles": [
+    "C:\\Users\\Abdelrahman Shoaib\\.nuget\\packages\\automapper\\17.0.0\\automapper.17.0.0.nupkg.sha512",
     "C:\\Users\\Abdelrahman Shoaib\\.nuget\\packages\\azure.core\\1.50.0\\azure.core.1.50.0.nupkg.sha512",
     "C:\\Users\\Abdelrahman Shoaib\\.nuget\\packages\\azure.identity\\1.17.1\\azure.identity.1.17.1.nupkg.sha512",
     "C:\\Users\\Abdelrahman Shoaib\\.nuget\\packages\\google.apis\\1.79.0\\google.apis.1.79.0.nupkg.sha512",
