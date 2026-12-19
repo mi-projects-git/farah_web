@@ -12,6 +12,7 @@ namespace FarahProject.Application
         public static IServiceCollection AddApplicationServicesMethod(this IServiceCollection services)
         {
             services.AddScoped<IUserService, UserServices>();
+            services.AddScoped<ICategoryService, CategoryService>();
             return services;
         }
     }

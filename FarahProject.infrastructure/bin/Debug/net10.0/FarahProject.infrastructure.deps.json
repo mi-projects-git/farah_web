@@ -1065,6 +1065,7 @@
       },
       "FarahProject.Application/1.0.0": {
         "dependencies": {
+          "AutoMapper": "17.0.0",
           "FarahProject.Domain": "1.0.0"
         },
         "runtime": {

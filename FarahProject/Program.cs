@@ -27,6 +27,7 @@ namespace FarahProject.Api
 
             // Application Services
             builder.Services.AddApplicationServicesMethod();
+            
 
             // JWT Settings
             builder.Services.Configure<JwtSettings>(

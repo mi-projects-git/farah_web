@@ -14,7 +14,7 @@ using System.Reflection;
 [assembly: System.Reflection.AssemblyCompanyAttribute("FarahProject.Domain")]
 [assembly: System.Reflection.AssemblyConfigurationAttribute("Debug")]
 [assembly: System.Reflection.AssemblyFileVersionAttribute("1.0.0.0")]
-[assembly: System.Reflection.AssemblyInformationalVersionAttribute("1.0.0+bfdbaa25980fcd2f8d31d05e6fc661dd90694c88")]
+[assembly: System.Reflection.AssemblyInformationalVersionAttribute("1.0.0+dfcf21d92d04406c100a831d2ca7bdbba90b8ed9")]
 [assembly: System.Reflection.AssemblyProductAttribute("FarahProject.Domain")]
 [assembly: System.Reflection.AssemblyTitleAttribute("FarahProject.Domain")]
 [assembly: System.Reflection.AssemblyVersionAttribute("1.0.0.0")]

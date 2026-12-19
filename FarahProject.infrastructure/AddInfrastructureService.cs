@@ -1,6 +1,7 @@
 ﻿using AcadmyCourses.IDentity.Inftustucture.JWT;
 using FarahProject.Application.contracts;
 using FarahProject.Application.contracts.Repository;
+using FarahProject.Domain.contract;
 using FarahProject.infrastructure.Data.DBContext;
 using FarahProject.infrastructure.Data.Entities;
 using FarahProject.infrastructure.profile;
@@ -29,8 +30,9 @@ namespace FarahProject.infrastructure
             services.AddScoped<IJwtCreator, JwtCreator>();
             services.AddScoped<IUserRepo, UserRepositoryImplemntation>();
             services.AddScoped<IImageRepo, ImageRepo>();
+            services.AddScoped(typeof(IRepository<>), typeof(GenericRepository<>));
             services.AddAutoMapper(option=>option.AddProfile(new GetDataOfUserProfile()),typeof(GetDataOfUserProfile).Assembly);
-
+            services.AddScoped<IUniteWork, UniteOfWork>();
             // Data Protection Configuration
             services.AddDataProtection();
 
