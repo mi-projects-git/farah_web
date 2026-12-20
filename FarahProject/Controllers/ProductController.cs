@@ -1,0 +1,41 @@
+using AcadmyCourses.IDentity.Api.Controllers;
+using FarahProject.Application.contracts.services;
+using FarahProject.Application.Dtos;
+using Microsoft.AspNetCore.Mvc;
+
+namespace FarahProject.Api.Controllers
+{
+    [Route("api/[controller]")]
+    [ApiController]
+    public class ProductController : BaseApiController
+    {
+        private readonly IProductService _productService;
+
+        public ProductController(IProductService productService)
+        {
+            _productService = productService;
+        }
+
+        [HttpPost]
+        public async Task<IActionResult> CreateProduct(
+            [FromForm] CreateProductRequestDto request,
+            CancellationToken cancellationToken)
+        {
+            var result = await _productService.CreateProductAsync(request, cancellationToken);
+            return HandleResult(result);
+        }
+
+        [HttpGet("best-sellers")]
+        public async Task<IActionResult> GetBestSellerProducts(
+            [FromQuery] int pageNumber = 1,
+            [FromQuery] int pageSize = 10,
+            CancellationToken cancellationToken = default)
+        {
+            var result = await _productService.GetBestSellerProductsAsync(
+                pageNumber,
+                pageSize,
+                cancellationToken);
+            return HandleResult(result);
+        }
+    }
+}

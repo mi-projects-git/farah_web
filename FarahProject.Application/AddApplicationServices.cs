@@ -13,6 +13,7 @@ namespace FarahProject.Application
         {
             services.AddScoped<IUserService, UserServices>();
             services.AddScoped<ICategoryService, CategoryService>();
+            services.AddScoped<IProductService, ProductService>();
             return services;
         }
     }
