@@ -1,4 +1,5 @@
 ﻿using FarahProject.infrastructure.Configutations;
+using FarahProject.infrastructure.Data.Entities;
 using System;
 using System.Collections.Generic;
 using System.Text;
@@ -17,8 +18,8 @@ namespace FarahProject.Domain.Entity
         public int Quantity { get; set; }
         public DateTime CreateAt { get; set; }
         public bool IsAvailable { get; set; }
-        public Category Category { get; set; } =default!;
+        public Category Category { get; set; } = default!;
         public int CategoryId { get; set; }
-        
+        public ICollection<Review> Reviews { get; set; } = new HashSet<Review>();
     }
 }

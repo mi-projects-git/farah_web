@@ -14,7 +14,7 @@ using System.Reflection;
 [assembly: System.Reflection.AssemblyCompanyAttribute("FarahProject.Application")]
 [assembly: System.Reflection.AssemblyConfigurationAttribute("Debug")]
 [assembly: System.Reflection.AssemblyFileVersionAttribute("1.0.0.0")]
-[assembly: System.Reflection.AssemblyInformationalVersionAttribute("1.0.0+15327fd024c38c4e14edbbc254defa1f5a08a10c")]
+[assembly: System.Reflection.AssemblyInformationalVersionAttribute("1.0.0+e4b7bd58c1f4b73719b1c0c923aa9a5fb5a705a1")]
 [assembly: System.Reflection.AssemblyProductAttribute("FarahProject.Application")]
 [assembly: System.Reflection.AssemblyTitleAttribute("FarahProject.Application")]
 [assembly: System.Reflection.AssemblyVersionAttribute("1.0.0.0")]

@@ -1,3 +1,4 @@
+using AutoMapper;
 using FarahProject.Application.contracts.services;
 using FarahProject.Application.Dtos;
 using FarahProject.Application.Specefication;
@@ -13,11 +14,13 @@ namespace FarahProject.Application.services
     {
         private readonly IUniteWork _unitOfWork;
         private readonly IImageRepo _imageRepo;
+        private readonly IMapper _mapper;
 
-        public ProductService(IUniteWork unitOfWork , IImageRepo imageRepo)
+        public ProductService(IUniteWork unitOfWork, IImageRepo imageRepo, IMapper mapper)
         {
             _unitOfWork = unitOfWork;
             _imageRepo = imageRepo;
+            _mapper = mapper;
         }
 
         public async Task<Result<CreateProductResponseDto>> CreateProductAsync(
@@ -112,6 +115,33 @@ namespace FarahProject.Application.services
             };
 
             return Result<PagedBestSellerProductsResponseDto>.Success(response);
+        }
+
+        public async Task<Result<IReadOnlyList<ProductWithReviewsDto>>> GetAllProductsWithReviewsAsync(
+            CancellationToken cancellationToken)
+        {
+            var products = await _unitOfWork.GetRepository<Product>()
+                .ListAsync(new GetAllProductsSpecification(), cancellationToken);
+            var response = _mapper.Map<List<ProductWithReviewsDto>>(products);
+
+            return Result<IReadOnlyList<ProductWithReviewsDto>>.Success(response);
+        }
+
+        public async Task<Result<IReadOnlyList<ProductWithReviewsDto>>> SearchProductsAsync(
+            string searchTerm,
+            CancellationToken cancellationToken)
+        {
+            if (string.IsNullOrWhiteSpace(searchTerm))
+            {
+                return Result<IReadOnlyList<ProductWithReviewsDto>>.Failure(
+                    Error.Validation("Product.SearchTermRequired", "Search term cannot be empty."));
+            }
+
+            var products = await _unitOfWork.GetRepository<Product>()
+                .ListAsync(new SearchProductsSpecification(searchTerm.Trim()), cancellationToken);
+            var response = _mapper.Map<List<ProductWithReviewsDto>>(products);
+
+            return Result<IReadOnlyList<ProductWithReviewsDto>>.Success(response);
         }
     }
 }

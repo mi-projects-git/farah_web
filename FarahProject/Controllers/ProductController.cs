@@ -25,6 +25,22 @@ namespace FarahProject.Api.Controllers
             return HandleResult(result);
         }
 
+        [HttpGet]
+        public async Task<IActionResult> GetAllProductsWithReviews(CancellationToken cancellationToken)
+        {
+            var result = await _productService.GetAllProductsWithReviewsAsync(cancellationToken);
+            return HandleResult(result);
+        }
+
+        [HttpGet("search")]
+        public async Task<IActionResult> SearchProducts(
+            [FromQuery] string searchTerm,
+            CancellationToken cancellationToken)
+        {
+            var result = await _productService.SearchProductsAsync(searchTerm, cancellationToken);
+            return HandleResult(result);
+        }
+
         [HttpGet("best-sellers")]
         public async Task<IActionResult> GetBestSellerProducts(
             [FromQuery] int pageNumber = 1,

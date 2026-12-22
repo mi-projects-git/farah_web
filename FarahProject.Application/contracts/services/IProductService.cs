@@ -10,5 +10,7 @@ namespace FarahProject.Application.contracts.services
             int pageNumber,
             int pageSize,
             CancellationToken cancellationToken);
+        Task<Result<IReadOnlyList<ProductWithReviewsDto>>> GetAllProductsWithReviewsAsync(CancellationToken cancellationToken);
+        Task<Result<IReadOnlyList<ProductWithReviewsDto>>> SearchProductsAsync(string searchTerm, CancellationToken cancellationToken);
     }
 }

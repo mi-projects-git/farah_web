@@ -1066,7 +1066,8 @@
       "FarahProject.Application/1.0.0": {
         "dependencies": {
           "AutoMapper": "17.0.0",
-          "FarahProject.Domain": "1.0.0"
+          "FarahProject.Domain": "1.0.0",
+          "Microsoft.EntityFrameworkCore": "10.0.16"
         },
         "runtime": {
           "FarahProject.Application.dll": {
@@ -1076,6 +1077,9 @@
         }
       },
       "FarahProject.Domain/1.0.0": {
+        "dependencies": {
+          "Microsoft.AspNetCore.Identity.EntityFrameworkCore": "10.0.16"
+        },
         "runtime": {
           "FarahProject.Domain.dll": {
             "assemblyVersion": "1.0.0.0",

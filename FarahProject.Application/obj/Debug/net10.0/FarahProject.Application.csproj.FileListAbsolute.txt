@@ -14,3 +14,9 @@ C:\Users\Abdelrahman Shoaib\source\repos\FarahProject\FarahProject.Application\o
 C:\Users\Abdelrahman Shoaib\source\repos\FarahProject\FarahProject.Application\obj\Debug\net10.0\refint\FarahProject.Application.dll
 C:\Users\Abdelrahman Shoaib\source\repos\FarahProject\FarahProject.Application\obj\Debug\net10.0\FarahProject.Application.pdb
 C:\Users\Abdelrahman Shoaib\source\repos\FarahProject\FarahProject.Application\obj\Debug\net10.0\ref\FarahProject.Application.dll
+C:\Users\Abdelrahman Shoaib\AppData\Local\Microsoft\VisualStudio\CopilotCli\session-state\files\verification-buildDebug\net10.0\FarahProject.Application.deps.json
+C:\Users\Abdelrahman Shoaib\AppData\Local\Microsoft\VisualStudio\CopilotCli\session-state\files\verification-buildDebug\net10.0\FarahProject.Application.dll
+C:\Users\Abdelrahman Shoaib\AppData\Local\Microsoft\VisualStudio\CopilotCli\session-state\files\verification-buildDebug\net10.0\FarahProject.Application.pdb
+C:\Users\Abdelrahman Shoaib\AppData\Local\Microsoft\VisualStudio\CopilotCli\session-state\files\verification-searchDebug\net10.0\FarahProject.Application.deps.json
+C:\Users\Abdelrahman Shoaib\AppData\Local\Microsoft\VisualStudio\CopilotCli\session-state\files\verification-searchDebug\net10.0\FarahProject.Application.dll
+C:\Users\Abdelrahman Shoaib\AppData\Local\Microsoft\VisualStudio\CopilotCli\session-state\files\verification-searchDebug\net10.0\FarahProject.Application.pdb

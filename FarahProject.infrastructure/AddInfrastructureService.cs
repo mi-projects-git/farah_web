@@ -31,8 +31,13 @@ namespace FarahProject.infrastructure
             services.AddScoped<IUserRepo, UserRepositoryImplemntation>();
             services.AddScoped<IImageRepo, ImageRepo>();
             services.AddScoped(typeof(IRepository<>), typeof(GenericRepository<>));
-            services.AddAutoMapper(option=>option.AddProfile(new GetDataOfUserProfile()),typeof(GetDataOfUserProfile).Assembly);
+            services.AddAutoMapper(option =>
+            {
+                option.AddProfile(new GetDataOfUserProfile());
+                option.AddProfile(new FarahProject.Application.Profiles.ProductMappingProfile());
+            }, typeof(GetDataOfUserProfile).Assembly);
             services.AddScoped<IUniteWork, UniteOfWork>();
+            services.AddScoped<IReviewRepo, ReviewRepo>();
             // Data Protection Configuration
             services.AddDataProtection();
 
