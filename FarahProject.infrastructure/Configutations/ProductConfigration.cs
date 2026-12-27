@@ -21,6 +21,10 @@ namespace FarahProject.infrastructure.Configutations
                 .Property(p => p.Description)
                 .IsRequired()
                 .HasMaxLength(500);
+            builder
+                .Property(p => p.Color)
+                .IsRequired()
+                .HasMaxLength(50);
             builder.HasOne(p => p.Category)
                 .WithMany(c => c.Products)
                 .HasForeignKey(p => p.CategoryId)

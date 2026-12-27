@@ -41,6 +41,27 @@ namespace FarahProject.Api.Controllers
             return HandleResult(result);
         }
 
+        [HttpGet("random")]
+        public async Task<IActionResult> GetRandomProduct(
+            [FromQuery] decimal? minPrice,
+            [FromQuery] decimal? maxPrice,
+            [FromQuery] decimal? minRating,
+            [FromQuery] decimal? maxRating,
+            [FromQuery] string? color,
+            [FromQuery] int? categoryId,
+            CancellationToken cancellationToken)
+        {
+            var result = await _productService.GetRandomProductAsync(
+                minPrice,
+                maxPrice,
+                minRating,
+                maxRating,
+                color,
+                categoryId,
+                cancellationToken);
+            return HandleResult(result);
+        }
+
         [HttpGet("best-sellers")]
         public async Task<IActionResult> GetBestSellerProducts(
             [FromQuery] int pageNumber = 1,

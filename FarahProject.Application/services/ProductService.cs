@@ -12,6 +12,9 @@ namespace FarahProject.Application.services
 {
     public class ProductService : IProductService
     {
+        private static readonly object RandomProductLock = new();
+        private static readonly Dictionary<string, Guid> LastSelectedProductIds = new();
+
         private readonly IUniteWork _unitOfWork;
         private readonly IImageRepo _imageRepo;
         private readonly IMapper _mapper;
@@ -46,6 +49,8 @@ namespace FarahProject.Application.services
                 NameOfProduct = request.NameOfProduct,
                 Description = request.Description,
                 Price = request.Price,
+                Color = request.Color.Trim(),
+                Rating = request.Rating,
                 ImageUrl = imageUrl,
                 Quantity = request.Quantity,
                 CategoryId = request.CategoryId,
@@ -66,6 +71,8 @@ namespace FarahProject.Application.services
                 NameOfProduct = product.NameOfProduct,
                 Description = product.Description,
                 Price = product.Price,
+                Color = product.Color,
+                Rating = product.Rating,
                 ImageUrl = product.ImageUrl,
                 Quantity = product.Quantity,
                 IsAvailable = product.IsAvailable,
@@ -75,73 +82,119 @@ namespace FarahProject.Application.services
             return Result<CreateProductResponseDto>.Success(response);
         }
 
-        public async Task<Result<PagedBestSellerProductsResponseDto>> GetBestSellerProductsAsync(
+        public async Task<Result<BestSellerProductDto>> GetBestSellerProductsAsync(
             int pageNumber,
             int pageSize,
             CancellationToken cancellationToken)
         {
             if (pageNumber < 1 || pageSize < 1 || (long)(pageNumber - 1) * pageSize > int.MaxValue)
             {
-                return Result<PagedBestSellerProductsResponseDto>.Failure(
+                return Result<BestSellerProductDto>.Failure(
                     Error.Validation("ErrorType.Validation", "Page number and page size must be positive and within the supported range."));
             }
 
-            var repository = _unitOfWork.GetRepository<Product>();
-            var specification = new GetBestSellerSpacification(pageNumber, pageSize);
-            var products = await repository.ListAsync(specification, cancellationToken);
-            var totalCount = await repository.CountAsync(specification, cancellationToken);
-
-            var items = products.Select(product => new BestSellerProductDto
-                {
-                    Id = product.Id,
-                    NameOfProduct = product.NameOfProduct,
-                    Description = product.Description,
-                    Price = product.Price,
-                    ImageUrl = product.ImageUrl,
-                    CountOfSell = product.CountOfSell,
-                    Quantity = product.Quantity,
-                    IsAvailable = product.IsAvailable,
-                    CategoryId = product.CategoryId
-                }).ToList();
-
-            var response = new PagedBestSellerProductsResponseDto
+            var products = await _unitOfWork.GetRepository<Product>()
+                .ListAsync(new GetBestSellerSpacification(pageNumber, pageSize), cancellationToken);
+            if (products.Count == 0)
             {
-                PageNumber = pageNumber,
-                PageSize = pageSize,
-                ItemsCount = items.Count,
-               
-                TotalPages = (int)Math.Ceiling(totalCount / (double)pageSize),
-                Items = items
+                return Result<BestSellerProductDto>.Failure(
+                    Error.NotFound("ErrorType.NotFound", "No matching product was found."));
+            }
+
+            var product = SelectRandomProduct(products, nameof(GetBestSellerProductsAsync));
+            var response = new BestSellerProductDto
+            {
+                Id = product.Id,
+                NameOfProduct = product.NameOfProduct,
+                Description = product.Description,
+                Price = product.Price,
+                Color = product.Color,
+                Rating = product.Rating,
+                ImageUrl = product.ImageUrl,
+                CountOfSell = product.CountOfSell,
+                Quantity = product.Quantity,
+                IsAvailable = product.IsAvailable,
+                CategoryId = product.CategoryId
             };
 
-            return Result<PagedBestSellerProductsResponseDto>.Success(response);
+            return Result<BestSellerProductDto>.Success(response);
         }
 
-        public async Task<Result<IReadOnlyList<ProductWithReviewsDto>>> GetAllProductsWithReviewsAsync(
+        public Task<Result<ProductWithReviewsDto>> GetAllProductsWithReviewsAsync(
             CancellationToken cancellationToken)
         {
-            var products = await _unitOfWork.GetRepository<Product>()
-                .ListAsync(new GetAllProductsSpecification(), cancellationToken);
-            var response = _mapper.Map<List<ProductWithReviewsDto>>(products);
-
-            return Result<IReadOnlyList<ProductWithReviewsDto>>.Success(response);
+            return GetRandomProductWithReviewsAsync(
+                new GetAllProductsSpecification(), nameof(GetAllProductsWithReviewsAsync), cancellationToken);
         }
 
-        public async Task<Result<IReadOnlyList<ProductWithReviewsDto>>> SearchProductsAsync(
+        public async Task<Result<ProductWithReviewsDto>> SearchProductsAsync(
             string searchTerm,
             CancellationToken cancellationToken)
         {
             if (string.IsNullOrWhiteSpace(searchTerm))
             {
-                return Result<IReadOnlyList<ProductWithReviewsDto>>.Failure(
+                return Result<ProductWithReviewsDto>.Failure(
                     Error.Validation("Product.SearchTermRequired", "Search term cannot be empty."));
             }
 
-            var products = await _unitOfWork.GetRepository<Product>()
-                .ListAsync(new SearchProductsSpecification(searchTerm.Trim()), cancellationToken);
-            var response = _mapper.Map<List<ProductWithReviewsDto>>(products);
+            return await GetRandomProductWithReviewsAsync(
+                new SearchProductsSpecification(searchTerm.Trim()), nameof(SearchProductsAsync), cancellationToken);
+        }
 
-            return Result<IReadOnlyList<ProductWithReviewsDto>>.Success(response);
+        public async Task<Result<ProductWithReviewsDto>> GetRandomProductAsync(
+            decimal? minPrice,
+            decimal? maxPrice,
+            decimal? minRating,
+            decimal? maxRating,
+            string? color,
+            int? categoryId,
+            CancellationToken cancellationToken)
+        {
+            if ((minPrice.HasValue && maxPrice.HasValue && minPrice > maxPrice)
+                || (minRating.HasValue && maxRating.HasValue && minRating > maxRating)
+                || (categoryId.HasValue && categoryId <= 0))
+            {
+                return Result<ProductWithReviewsDto>.Failure(
+                    Error.Validation("Product.InvalidFilters", "Filter ranges must be valid and category ID must be positive."));
+            }
+
+            var normalizedColor = string.IsNullOrWhiteSpace(color) ? null : color.Trim();
+            var specification = new FilterProductsSpecification(
+                minPrice, maxPrice, minRating, maxRating, normalizedColor, categoryId);
+
+            return await GetRandomProductWithReviewsAsync(
+                specification, nameof(GetRandomProductAsync), cancellationToken);
+        }
+
+        private async Task<Result<ProductWithReviewsDto>> GetRandomProductWithReviewsAsync(
+            ISpecification<Product> specification,
+            string selectionKey,
+            CancellationToken cancellationToken)
+        {
+            var products = await _unitOfWork.GetRepository<Product>()
+                .ListAsync(specification, cancellationToken);
+            if (products.Count == 0)
+            {
+                return Result<ProductWithReviewsDto>.Failure(
+                    Error.NotFound("ErrorType.NotFound", "No matching product was found."));
+            }
+
+            var product = SelectRandomProduct(products, selectionKey);
+            return Result<ProductWithReviewsDto>.Success(_mapper.Map<ProductWithReviewsDto>(product));
+        }
+
+        private static Product SelectRandomProduct(IReadOnlyList<Product> products, string selectionKey)
+        {
+            lock (RandomProductLock)
+            {
+                var previousProductId = LastSelectedProductIds.GetValueOrDefault(selectionKey);
+                var candidates = products.Count > 1
+                    ? products.Where(product => product.Id != previousProductId).ToArray()
+                    : products;
+                var selectedProduct = candidates[Random.Shared.Next(candidates.Count)];
+                LastSelectedProductIds[selectionKey] = selectedProduct.Id;
+                return selectedProduct;
+            }
         }
     }
 }

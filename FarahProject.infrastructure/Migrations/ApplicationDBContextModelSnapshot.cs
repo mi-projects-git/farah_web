@@ -31,6 +31,11 @@ namespace FarahProject.infrastructure.Migrations
                     b.Property<int>("CategoryId")
                         .HasColumnType("int");
 
+                    b.Property<string>("Color")
+                        .IsRequired()
+                        .HasMaxLength(50)
+                        .HasColumnType("nvarchar(50)");
+
                     b.Property<int>("CountOfSell")
                         .HasColumnType("int");
 
@@ -185,6 +190,29 @@ namespace FarahProject.infrastructure.Migrations
                         .HasFilter("[NormalizedUserName] IS NOT NULL");
 
                     b.ToTable("AspNetUsers", (string)null);
+                });
+
+            modelBuilder.Entity("FarahProject.infrastructure.Data.Entities.Favorite", b =>
+                {
+                    b.Property<Guid>("Id")
+                        .ValueGeneratedOnAdd()
+                        .HasColumnType("uniqueidentifier");
+
+                    b.Property<Guid>("ProductId")
+                        .HasColumnType("uniqueidentifier");
+
+                    b.Property<string>("UserId")
+                        .IsRequired()
+                        .HasColumnType("nvarchar(450)");
+
+                    b.HasKey("Id");
+
+                    b.HasIndex("ProductId");
+
+                    b.HasIndex("UserId", "ProductId")
+                        .IsUnique();
+
+                    b.ToTable("Favorite");
                 });
 
             modelBuilder.Entity("FarahProject.infrastructure.Data.Entities.RefreshToken", b =>
@@ -396,6 +424,25 @@ namespace FarahProject.infrastructure.Migrations
                     b.Navigation("Category");
                 });
 
+            modelBuilder.Entity("FarahProject.infrastructure.Data.Entities.Favorite", b =>
+                {
+                    b.HasOne("FarahProject.Domain.Entity.Product", "Product")
+                        .WithMany()
+                        .HasForeignKey("ProductId")
+                        .OnDelete(DeleteBehavior.Cascade)
+                        .IsRequired();
+
+                    b.HasOne("FarahProject.infrastructure.Data.Entities.ApplicationUser", "User")
+                        .WithMany()
+                        .HasForeignKey("UserId")
+                        .OnDelete(DeleteBehavior.Cascade)
+                        .IsRequired();
+
+                    b.Navigation("Product");
+
+                    b.Navigation("User");
+                });
+
             modelBuilder.Entity("FarahProject.infrastructure.Data.Entities.RefreshToken", b =>
                 {
                     b.HasOne("FarahProject.infrastructure.Data.Entities.ApplicationUser", "User")
@@ -410,7 +457,7 @@ namespace FarahProject.infrastructure.Migrations
             modelBuilder.Entity("FarahProject.infrastructure.Data.Entities.Review", b =>
                 {
                     b.HasOne("FarahProject.Domain.Entity.Product", "product")
-                        .WithMany()
+                        .WithMany("Reviews")
                         .HasForeignKey("productID")
                         .OnDelete(DeleteBehavior.Cascade)
                         .IsRequired();
@@ -475,6 +522,11 @@ namespace FarahProject.infrastructure.Migrations
                         .HasForeignKey("UserId")
                         .OnDelete(DeleteBehavior.Cascade)
                         .IsRequired();
+                });
+
+            modelBuilder.Entity("FarahProject.Domain.Entity.Product", b =>
+                {
+                    b.Navigation("Reviews");
                 });
 
             modelBuilder.Entity("FarahProject.infrastructure.Configutations.Category", b =>

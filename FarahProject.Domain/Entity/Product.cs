@@ -14,7 +14,8 @@ namespace FarahProject.Domain.Entity
         public decimal Price { get; set; }
         public int CountOfSell { get; set; }
         public string ImageUrl { get; set; } = string.Empty;
-        public decimal Rating { get; set; } = default!;
+        public string Color { get; set; } = string.Empty;
+        public decimal Rating { get; set; }
         public int Quantity { get; set; }
         public DateTime CreateAt { get; set; }
         public bool IsAvailable { get; set; }
