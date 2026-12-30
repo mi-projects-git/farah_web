@@ -16,6 +16,8 @@ namespace FarahProject.Application
             services.AddScoped<IProductService, ProductService>();
             services.AddScoped<IReviewService, ReviewService>();
             services.AddScoped<IFavoriteService, FavoriteService>();
+            services.AddScoped<IRateService, RateService>();
+            services.AddScoped<ICartService, CartService>();
             return services;
         }
     }

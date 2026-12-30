@@ -26,6 +26,11 @@ namespace FarahProject.Application.services
         {
             return await _reviewRepo.EditReviewAsync(userId, reviewId, request, token);
         }
+
+        public async Task<Result<ReviewResponseDto>> GetReviewByIdAsync(Guid reviewId, CancellationToken token = default)
+        {
+            return await _reviewRepo.GetReviewByIdAsync(reviewId, token);
+        }
     }
 }
 

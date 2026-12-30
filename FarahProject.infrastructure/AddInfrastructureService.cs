@@ -13,6 +13,7 @@ using Microsoft.EntityFrameworkCore;
 using Microsoft.Extensions.Configuration;
 using Microsoft.Extensions.DependencyInjection;
 using Microsoft.IdentityModel.Tokens;
+using StackExchange.Redis;
 using System.Text;
 
 namespace FarahProject.infrastructure
@@ -23,6 +24,17 @@ namespace FarahProject.infrastructure
             this IServiceCollection services,
             IConfiguration configuration)
         {
+            var redisConnectionString = configuration.GetConnectionString("Redis")
+                ?? throw new InvalidOperationException("Redis connection string is missing.");
+
+            services.AddStackExchangeRedisCache(options =>
+            {
+                options.Configuration = redisConnectionString;
+                options.InstanceName = "FarahProject:";
+            });
+            services.AddSingleton<IConnectionMultiplexer>(
+                _ => ConnectionMultiplexer.Connect(redisConnectionString));
+
             // Database Configuration
             services.AddDbContext<ApplicationDBContext>(options =>
                 options.UseSqlServer(
@@ -30,6 +42,7 @@ namespace FarahProject.infrastructure
             services.AddScoped<IJwtCreator, JwtCreator>();
             services.AddScoped<IUserRepo, UserRepositoryImplemntation>();
             services.AddScoped<IImageRepo, ImageRepo>();
+            services.AddScoped<IProductRepository, ProductRepository>();
             services.AddScoped(typeof(IRepository<>), typeof(GenericRepository<>));
             services.AddAutoMapper(option =>
             {
@@ -38,6 +51,7 @@ namespace FarahProject.infrastructure
             }, typeof(GetDataOfUserProfile).Assembly);
             services.AddScoped<IUniteWork, UniteOfWork>();
             services.AddScoped<IReviewRepo, ReviewRepo>();
+            services.AddScoped<ICartRepository, RedisCartRepository>();
             // Data Protection Configuration
             services.AddDataProtection();
 

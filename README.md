@@ -13,3 +13,11 @@ The API registers an SMTP-backed Identity email sender for password-reset messag
 Do not commit SMTP credentials to source control.dotnet user-secrets set "Email:Smtp:FromAddress" "عنوانك@gmail.com" --project ".\FarahProject\FarahProject.Api.csproj"
 dotnet user-secrets set "Email:Smtp:Username" "عنوانك@gmail.com" --project ".\FarahProject\FarahProject.Api.csproj"
 dotnet user-secrets set "Email:Smtp:Password" "App Password" --project ".\FarahProject\FarahProject.Api.csproj"
+
+## Redis distributed cache
+
+The API registers `IDistributedCache` with Redis. The default connection is `localhost:6379`; override it with the `ConnectionStrings__Redis` environment variable when needed. Start a local Redis instance with Docker:
+
+```powershell
+docker run --name farah-redis -p 6379:6379 -d redis:7-alpine
+```

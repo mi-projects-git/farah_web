@@ -1,6 +1,6 @@
 {
   "version": 2,
-  "dgSpecHash": "KlYM8g73tVs=",
+  "dgSpecHash": "NPumMvv4h3Y=",
   "success": true,
   "projectFilePath": "C:\\Users\\Abdelrahman Shoaib\\source\\repos\\FarahProject\\FarahProject.infrastructure\\FarahProject.infrastructure.csproj",
   "expectedPackageFiles": [
@@ -37,6 +37,7 @@
     "C:\\Users\\Abdelrahman Shoaib\\.nuget\\packages\\microsoft.entityframeworkcore.tools\\10.0.16\\microsoft.entityframeworkcore.tools.10.0.16.nupkg.sha512",
     "C:\\Users\\Abdelrahman Shoaib\\.nuget\\packages\\microsoft.extensions.caching.abstractions\\10.0.16\\microsoft.extensions.caching.abstractions.10.0.16.nupkg.sha512",
     "C:\\Users\\Abdelrahman Shoaib\\.nuget\\packages\\microsoft.extensions.caching.memory\\10.0.16\\microsoft.extensions.caching.memory.10.0.16.nupkg.sha512",
+    "C:\\Users\\Abdelrahman Shoaib\\.nuget\\packages\\microsoft.extensions.caching.stackexchangeredis\\10.0.16\\microsoft.extensions.caching.stackexchangeredis.10.0.16.nupkg.sha512",
     "C:\\Users\\Abdelrahman Shoaib\\.nuget\\packages\\microsoft.extensions.configuration\\10.0.16\\microsoft.extensions.configuration.10.0.16.nupkg.sha512",
     "C:\\Users\\Abdelrahman Shoaib\\.nuget\\packages\\microsoft.extensions.configuration.abstractions\\10.0.16\\microsoft.extensions.configuration.abstractions.10.0.16.nupkg.sha512",
     "C:\\Users\\Abdelrahman Shoaib\\.nuget\\packages\\microsoft.extensions.configuration.binder\\10.0.16\\microsoft.extensions.configuration.binder.10.0.16.nupkg.sha512",
@@ -67,6 +68,8 @@
     "C:\\Users\\Abdelrahman Shoaib\\.nuget\\packages\\mimekit.core\\5.1.0\\mimekit.core.5.1.0.nupkg.sha512",
     "C:\\Users\\Abdelrahman Shoaib\\.nuget\\packages\\mono.texttemplating\\3.0.0\\mono.texttemplating.3.0.0.nupkg.sha512",
     "C:\\Users\\Abdelrahman Shoaib\\.nuget\\packages\\newtonsoft.json\\13.0.4\\newtonsoft.json.13.0.4.nupkg.sha512",
+    "C:\\Users\\Abdelrahman Shoaib\\.nuget\\packages\\pipelines.sockets.unofficial\\2.2.8\\pipelines.sockets.unofficial.2.2.8.nupkg.sha512",
+    "C:\\Users\\Abdelrahman Shoaib\\.nuget\\packages\\stackexchange.redis\\2.7.27\\stackexchange.redis.2.7.27.nupkg.sha512",
     "C:\\Users\\Abdelrahman Shoaib\\.nuget\\packages\\system.clientmodel\\1.8.0\\system.clientmodel.1.8.0.nupkg.sha512",
     "C:\\Users\\Abdelrahman Shoaib\\.nuget\\packages\\system.codedom\\7.0.0\\system.codedom.7.0.0.nupkg.sha512",
     "C:\\Users\\Abdelrahman Shoaib\\.nuget\\packages\\system.composition\\9.0.0\\system.composition.9.0.0.nupkg.sha512",

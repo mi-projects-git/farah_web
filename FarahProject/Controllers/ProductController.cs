@@ -32,6 +32,13 @@ namespace FarahProject.Api.Controllers
             return HandleResult(result);
         }
 
+        [HttpGet("{id:guid}")]
+        public async Task<IActionResult> GetProductById(Guid id, CancellationToken cancellationToken)
+        {
+            var result = await _productService.GetProductByIdAsync(id, cancellationToken);
+            return HandleResult(result);
+        }
+
         [HttpGet("search")]
         public async Task<IActionResult> SearchProducts(
             [FromQuery] string searchTerm,
@@ -72,6 +79,13 @@ namespace FarahProject.Api.Controllers
                 pageNumber,
                 pageSize,
                 cancellationToken);
+            return HandleResult(result);
+        }
+
+        [HttpGet("SortedProducts")]
+        public async Task<IActionResult> GetAllProductSortedByPrice(CancellationToken cancellationToken)
+        {
+            var result = await _productService.GetAllProductSortedByPrice(cancellationToken);
             return HandleResult(result);
         }
     }

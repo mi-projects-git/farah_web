@@ -17,12 +17,18 @@ namespace FarahProject.Application.services
 
         private readonly IUniteWork _unitOfWork;
         private readonly IImageRepo _imageRepo;
+        private readonly IProductRepository _productRepository;
         private readonly IMapper _mapper;
 
-        public ProductService(IUniteWork unitOfWork, IImageRepo imageRepo, IMapper mapper)
+        public ProductService(
+            IUniteWork unitOfWork,
+            IImageRepo imageRepo,
+            IProductRepository productRepository,
+            IMapper mapper)
         {
             _unitOfWork = unitOfWork;
             _imageRepo = imageRepo;
+            _productRepository = productRepository;
             _mapper = mapper;
         }
 
@@ -82,6 +88,20 @@ namespace FarahProject.Application.services
             return Result<CreateProductResponseDto>.Success(response);
         }
 
+        public async Task<Result<ProductWithReviewsDto>> GetProductByIdAsync(
+            Guid id,
+            CancellationToken cancellationToken)
+        {
+            var product = await _productRepository.GetByIdAsync(id, cancellationToken);
+            if (product is null)
+            {
+                return Result<ProductWithReviewsDto>.Failure(
+                    Error.NotFound("Product.NotFound", "Product not found."));
+            }
+
+            return Result<ProductWithReviewsDto>.Success(_mapper.Map<ProductWithReviewsDto>(product));
+        }
+
         public async Task<Result<BestSellerProductDto>> GetBestSellerProductsAsync(
             int pageNumber,
             int pageSize,
@@ -120,11 +140,14 @@ namespace FarahProject.Application.services
             return Result<BestSellerProductDto>.Success(response);
         }
 
-        public Task<Result<ProductWithReviewsDto>> GetAllProductsWithReviewsAsync(
+        public async Task<Result<IReadOnlyList<ProductWithReviewsDto>>> GetAllProductsWithReviewsAsync(
             CancellationToken cancellationToken)
         {
-            return GetRandomProductWithReviewsAsync(
-                new GetAllProductsSpecification(), nameof(GetAllProductsWithReviewsAsync), cancellationToken);
+            var products = await _unitOfWork.GetRepository<Product>()
+                .ListAsync(new GetAllProductsSpecification(), cancellationToken);
+            var response = _mapper.Map<IReadOnlyList<ProductWithReviewsDto>>(products);
+
+            return Result<IReadOnlyList<ProductWithReviewsDto>>.Success(response);
         }
 
         public async Task<Result<ProductWithReviewsDto>> SearchProductsAsync(
@@ -195,6 +218,12 @@ namespace FarahProject.Application.services
                 LastSelectedProductIds[selectionKey] = selectedProduct.Id;
                 return selectedProduct;
             }
+        }
+
+        public async Task<Result<IReadOnlyList<ProductWithReviewsDto>>> GetAllProductSortedByPrice(CancellationToken cancellationToken)
+        {
+            var SortedProducts = await _unitOfWork.GetRepository<Product>().ListAsync(new SpecificationOfProductSortByPrice());
+            return Result< IReadOnlyList < ProductWithReviewsDto >>.Success(_mapper.Map<IReadOnlyList<ProductWithReviewsDto>>(SortedProducts));
         }
     }
 }

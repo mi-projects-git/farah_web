@@ -10,5 +10,6 @@ namespace FarahProject.Application.contracts.Repository
     {
         public Task<Result<ReviewResponseDto>> AddReviewAsync(string userId, ReviewRequestDto reviewRequestDto, CancellationToken token = default);
         public Task<Result<ReviewResponseDto>> EditReviewAsync(string userId, Guid reviewId, EditReviewRequestDto request, CancellationToken token = default);
+        public Task<Result<ReviewResponseDto>> GetReviewByIdAsync(Guid reviewId, CancellationToken token = default);
     }
 }

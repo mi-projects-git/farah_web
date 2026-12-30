@@ -93,5 +93,26 @@ namespace FarahProject.infrastructure.Repository
 
             return Result<ReviewResponseDto>.Success(editedReview);
         }
+
+        public async Task<Result<ReviewResponseDto>> GetReviewByIdAsync(Guid reviewId, CancellationToken token = default)
+        {
+            var repository = _uniteWork.GetRepository<Review>();
+            var review = await repository.GetByIdAsync(reviewId, token);
+            if (review is null)
+            {
+                return Result<ReviewResponseDto>.Failure(
+                    Error.NotFound("ErrorType.NotFound", "Review not found."));
+            }
+
+            var reviewResponse = new ReviewResponseDto
+            {
+                ReviewID = review.Id,
+                ReviewText = review.ReviewText,
+                productId = review.productID,
+                userId = review.userID
+            };
+
+            return Result<ReviewResponseDto>.Success(reviewResponse);
+        }
     }
 }

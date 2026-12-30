@@ -79,6 +79,30 @@ namespace FarahProject.infrastructure.Migrations
                     b.ToTable("Product");
                 });
 
+            modelBuilder.Entity("FarahProject.Domain.Entity.Rate", b =>
+                {
+                    b.Property<Guid>("Id")
+                        .ValueGeneratedOnAdd()
+                        .HasColumnType("uniqueidentifier");
+
+                    b.Property<DateTime>("CreatAt")
+                        .ValueGeneratedOnAdd()
+                        .HasColumnType("datetime2")
+                        .HasDefaultValueSql("GETDATE()");
+
+                    b.Property<Guid>("ProductId")
+                        .HasColumnType("uniqueidentifier");
+
+                    b.Property<double>("Stars")
+                        .HasColumnType("float");
+
+                    b.HasKey("Id");
+
+                    b.HasIndex("ProductId");
+
+                    b.ToTable("Rate");
+                });
+
             modelBuilder.Entity("FarahProject.infrastructure.Configutations.Category", b =>
                 {
                     b.Property<int>("Id")
@@ -422,6 +446,17 @@ namespace FarahProject.infrastructure.Migrations
                         .IsRequired();
 
                     b.Navigation("Category");
+                });
+
+            modelBuilder.Entity("FarahProject.Domain.Entity.Rate", b =>
+                {
+                    b.HasOne("FarahProject.Domain.Entity.Product", "Product")
+                        .WithMany()
+                        .HasForeignKey("ProductId")
+                        .OnDelete(DeleteBehavior.Cascade)
+                        .IsRequired();
+
+                    b.Navigation("Product");
                 });
 
             modelBuilder.Entity("FarahProject.infrastructure.Data.Entities.Favorite", b =>

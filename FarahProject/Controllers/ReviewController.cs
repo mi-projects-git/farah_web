@@ -52,5 +52,14 @@ namespace FarahProject.Api.Controllers
             var result = await _reviewService.EditReviewAsync(userID, reviewId, request, cancellationToken);
             return HandleResult(result);
         }
+
+        [HttpGet("GetByID")]
+        public async Task<IActionResult> GetReviewById(
+         [FromQuery]   Guid reviewId,
+            CancellationToken cancellationToken)
+        {
+            var result = await _reviewService.GetReviewByIdAsync(reviewId, cancellationToken);
+            return HandleResult(result);
+        }
     }
 }

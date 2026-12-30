@@ -803,6 +803,10 @@
               "suppressParent": "All",
               "target": "Package",
               "version": "[10.0.16, )"
+            },
+            "Microsoft.Extensions.Caching.StackExchangeRedis": {
+              "target": "Package",
+              "version": "[10.0.16, )"
             }
           },
           "imports": [
